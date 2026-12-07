@@ -40,3 +40,20 @@ python scripts/prepare_data.py --data data
 ```bash
 MEMES_DATA=/path/to/data jupyter lab notebooks/01_eda.ipynb
 ```
+
+## Валидационный набор
+
+1. Стратифицированная по шаблонам выборка из 2010 мемов (dev 1006, test 1004):
+
+   ```bash
+   python scripts/make_val_sample.py --data data
+   ```
+
+   Берутся только мемы с английской подписью длиной 3–60 слов. Результат: `eval/memes_sample.jsonl`.
+
+2. Метрики: `src/memesearch/metrics.py` — Recall@k, MRR@k, nDCG@k (в среднем и по типам запросов), задержка p50/p95/p99 и QPS.
+
+```bash
+pip install -e .
+pytest
+```
