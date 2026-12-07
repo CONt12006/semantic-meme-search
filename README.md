@@ -20,3 +20,23 @@ python scripts/download_memes.py --dataset ImgFlip575K_Dataset --out data
 - `metadata.jsonl` — подписи, автор, просмотры, голоса, путь к картинке
 - `templates.jsonl` — описания шаблонов
 - `failed.tsv` — ссылки, которые не скачались
+
+## Очистка данных
+
+```bash
+python scripts/prepare_data.py --data data
+```
+
+- убирает 5 103 мема, чьи картинки удалены с imgflip;
+- чистит подписи (unicode, кавычки, пробелы, пустые блоки) и склеивает их в поле `text`;
+- убирает 7 306 дублей (тот же шаблон и тот же текст), оставляя копию с наибольшим числом голосов.
+
+Итог: **563 539 мемов, 99 шаблонов**. Файлы в `data/`: `memes.parquet`, `templates.parquet`, `cleaning_report.json`.
+
+## EDA
+
+[`notebooks/01_eda.ipynb`](notebooks/01_eda.ipynb): распределение по шаблонам, длина подписей, популярность, динамика шаблонов во времени, картинки, обоснование стратифицированной выборки для валидации. Графики сохраняются в `reports/figures/`.
+
+```bash
+MEMES_DATA=/path/to/data jupyter lab notebooks/01_eda.ipynb
+```
