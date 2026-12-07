@@ -7,3 +7,6 @@ matplotlib
 seaborn
 pillow
 jupyter
+anthropic>=2
+pydantic>=2
+pytest

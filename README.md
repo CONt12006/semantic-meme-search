@@ -40,3 +40,29 @@ python scripts/prepare_data.py --data data
 ```bash
 MEMES_DATA=/path/to/data jupyter lab notebooks/01_eda.ipynb
 ```
+
+## Валидационный набор
+
+1. Стратифицированная по шаблонам выборка из 2010 мемов (dev 1006, test 1004):
+
+   ```bash
+   python scripts/make_val_sample.py --data data
+   ```
+
+   Берутся только мемы с английской подписью длиной 3–60 слов. Результат: `eval/memes_sample.jsonl`.
+
+2. Запросы к ним генерирует Claude, по три на мем: `situation` (описание ситуации своими словами), `keywords` (2–5 слов), `template` (с названием шаблона). Нужен ключ Anthropic API.
+
+   ```bash
+   python scripts/generate_queries.py --limit 40   # пробный запуск
+   python scripts/generate_queries.py
+   ```
+
+   Результат: `eval/queries.jsonl` и `eval/qrels.tsv`. Для каждого запроса записано `overlap` — доля его слов, совпадающих с подписью.
+
+3. Метрики: `src/memesearch/metrics.py` — Recall@k, MRR@k, nDCG@k (в среднем и по типам запросов), задержка p50/p95/p99 и QPS.
+
+```bash
+pip install -e .
+pytest
+```

@@ -5,3 +5,6 @@ __pycache__/
 data/
 *.part
 .ipynb_checkpoints/
+eval/.cache/
+*.egg-info/
+.pytest_cache/
