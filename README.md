@@ -4,14 +4,62 @@
 итоговый эксперимент использует все 575948 записей [imgflip575k](https://github.com/schesa/ImgFlip575K_Dataset) и 99 шаблонов
 картинки не нужны для построения индексов
 
-## воспроизведение
+## установка
 
-чистая установка с python 3.12 и git
+Нужен Python 3.10+ и git.
+
+**Linux / macOS**
 
 ```bash
-python3.12 -m venv .venv
+git clone https://github.com/CONt12006/semantic-meme-search.git
+cd semantic-meme-search
+python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements-full.txt
+pip install -r requirements-full.txt -r requirements.txt
+pip install -e .
+```
+
+**Windows (PowerShell)**
+
+```powershell
+git clone https://github.com/CONt12006/semantic-meme-search.git
+cd semantic-meme-search
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements-full.txt -r requirements.txt
+pip install -e .
+```
+
+`requirements-full.txt` — закреплённые версии для поиска и экспериментов (torch, sentence-transformers, scikit-learn), `requirements.txt` — скачивание картинок, очистка и EDA. Для CPU-only машины torch можно поставить заранее: `pip install torch --index-url https://download.pytorch.org/whl/cpu`.
+
+### где данные
+
+Картинки (~34 ГБ) и очищенная таблица мемов в git не хранятся. Для поиска они не нужны: корпус собирается из исходных JSON (см. «воспроизведение»). Для картинок, очистки и EDA папка с данными ищется автоматически:
+
+1. переменная окружения `MEMES_DATA`;
+2. `semantic-meme-search/data` на внешнем диске с меткой `FLASH128` (Linux `/media/<user>/`, `/run/media/<user>/`, macOS `/Volumes/`, Windows `D:`–`Z:`);
+3. `data/` в репозитории.
+
+Если данные лежат в другом месте:
+
+```bash
+export MEMES_DATA=/path/to/semantic-meme-search/data          # Linux / macOS
+$env:MEMES_DATA = "E:\semantic-meme-search\data"             # Windows PowerShell
+```
+
+### проверка установки
+
+```bash
+python scripts/check_setup.py
+```
+
+Проверяет пакеты, находит данные, читает `memes.parquet`, открывает случайные картинки и запускает тесты.
+
+## воспроизведение
+
+после установки (см. выше)
+
+```bash
 PYTHONPATH=src python scripts/reproduce_full.py
 ```
 
@@ -165,6 +213,46 @@ PYTHONPATH=src python -m pytest -q
 
 [отчёт](reports/search_report.md) - [пять ошибок](experiments/2026-12-11_full/failures.json) - [план защиты](reports/defense.md)
 
+## картинки очистка и EDA
+
+### скачивание картинок
+
+Датасет [ImgFlip575K](https://github.com/schesa/ImgFlip575K_Dataset): 575 948 мемов, 99 шаблонов.
+
+```bash
+git clone --depth 1 https://github.com/schesa/ImgFlip575K_Dataset.git
+python scripts/download_memes.py --dataset ImgFlip575K_Dataset --out data
+```
+
+Скрипт можно останавливать и запускать заново: уже скачанные файлы пропускаются.
+
+Результат в `data/`:
+- `images/<шаблон>/<id>.jpg` — картинки мемов
+- `templates/<шаблон>.jpg` — пустые шаблоны
+- `metadata.jsonl` — подписи, автор, просмотры, голоса, путь к картинке
+- `templates.jsonl` — описания шаблонов
+- `failed.tsv` — ссылки, которые не скачались
+
+### очистка
+
+```bash
+python scripts/prepare_data.py
+```
+
+- убирает 5 103 мема, чьи картинки удалены с imgflip;
+- чистит подписи (unicode, кавычки, пробелы, пустые блоки) и склеивает их в поле `text`;
+- убирает 7 306 дублей (тот же шаблон и тот же текст), оставляя копию с наибольшим числом голосов.
+
+Итог: **563 539 мемов, 99 шаблонов** — набор для поиска по картинкам и для демо с локальными картинками. Файлы в `data/`: `memes.parquet`, `templates.parquet`, `cleaning_report.json`.
+
+### EDA
+
+[`notebooks/01_eda.ipynb`](notebooks/01_eda.ipynb): распределение по шаблонам, длина подписей, популярность, динамика шаблонов во времени, картинки, обоснование стратифицированной выборки для валидации. Графики сохраняются в `reports/figures/`.
+
+```bash
+jupyter lab notebooks/01_eda.ipynb
+```
+
 ## предыдущий этап и EDA
 
 первый проверочный эксперимент на 30000 документах сохранён в `experiments/2026-12-11_mvp`
@@ -172,8 +260,8 @@ PYTHONPATH=src python -m pytest -q
 текущая оценка использует расширенную разметку поэтому числа качества двух этапов нельзя напрямую сравнивать как эффект одного изменения
 старый запуск воспроизводится через `scripts/reproduce.py` с `requirements-search.txt`
 
-первоначальная очистка полного набора коллеги и EDA остаются в `scripts/prepare_data.py` и `notebooks/01_eda.ipynb`
-тот набор исключал удалённые картинки и дубли и содержал 563539 мемов
+очистка набора и EDA описаны выше в разделе «картинки очистка и EDA»
+очищенный набор исключает удалённые картинки и дубли и содержит 563539 мемов
 текущий эксперимент берёт все 575948 исходных записей и не проверяет наличие картинок
 для отдельного скачивания изображений остался `scripts/download_memes.py`
 ранний `eval/memes_sample.jsonl` из 2010 мемов с seed 42 в итоговой оценке не используется
