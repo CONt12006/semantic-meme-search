@@ -1,0 +1,20 @@
+[
+  {
+    "query": "when the weekend is finally here",
+    "status": 200,
+    "cards": 10,
+    "corpus_documents": 575948
+  },
+  {
+    "query": "my phone dies at the worst possible moment",
+    "status": 200,
+    "cards": 10,
+    "corpus_documents": 575948
+  },
+  {
+    "query": "trying not to laugh in class",
+    "status": 200,
+    "cards": 10,
+    "corpus_documents": 575948
+  }
+]

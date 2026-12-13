@@ -1,0 +1,52 @@
+{
+  "build": {
+    "query_encoding_seconds": 0.02205816697096452,
+    "query_embeddings_cached": false,
+    "query_encoding_latency": {
+      "p50_ms": 2.931437484221533,
+      "p95_ms": 3.1817687733564526,
+      "p99_ms": 3.339467477053404,
+      "mean_ms": 2.963517628086265,
+      "qps": 337.4368320008154
+    },
+    "caption": {
+      "encoding_seconds": 26.886370833031833,
+      "embeddings_cached": false,
+      "bm25_seconds": 0.16578325000591576,
+      "ivf_seconds": 0.20406283397460356,
+      "bm25_array_bytes": 2849536,
+      "exact_bytes": 46080000,
+      "ivf_bytes": 46396608,
+      "dimension": 384
+    },
+    "template": {
+      "encoding_seconds": 31.2278687080252,
+      "embeddings_cached": false,
+      "bm25_seconds": 0.30054333299631253,
+      "ivf_seconds": 0.14921708300244063,
+      "bm25_array_bytes": 3450480,
+      "exact_bytes": 46080000,
+      "ivf_bytes": 46396608,
+      "dimension": 384
+    }
+  },
+  "hardware": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "cpu": "arm",
+    "logical_cores": 12,
+    "device": "cpu",
+    "gpu": null
+  },
+  "corpus": {
+    "source": "https://github.com/schesa/ImgFlip575K_Dataset",
+    "source_revision": "71ee775cfd5de410401c4e13d0e8f144c458511e",
+    "seed": 20260605,
+    "eligible": 549681,
+    "documents": 30000,
+    "templates": 99,
+    "sha256": "b7f8262f0732ae8b58d9c66889c3947ddada153f23e38d0d8679da3f189dd4fb",
+    "selection": "uniform without replacement after ASCII/3-60 word filter and template+text/id deduplication",
+    "images": "URLs retained; availability not checked; no image features used"
+  },
+  "note": "first full encoding timings before deterministic BM25 term order and gzip artifacts; encoder procedure unchanged"
+}

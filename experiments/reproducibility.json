@@ -1,0 +1,14 @@
+{
+  "reference_run": "experiments/2026-12-11_mvp",
+  "independent_encoded_corpus_run": "experiments/2026-12-11_fresh",
+  "checks": {
+    "metrics.json": true,
+    "runs.json.gz": true,
+    "pool.jsonl": true,
+    "per_query.json": true,
+    "significance.json": true
+  },
+  "runs_sha256": "6b1ebf46ca921194079e2dcf116312d0a5682c3cdbd378f243b4e8f25c0e0d4d",
+  "metrics_sha256": "6ad77e4e06f30ea4c37dcd8505386f94465c9d898f0e12cfa4aa005c9ef609dc",
+  "note": "independent full encoding in data/fresh; both final code runs reused respective embeddings and rebuilt BM25/IVF/rankings; duplicate rankings and pool omitted from the second run"
+}

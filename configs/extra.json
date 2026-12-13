@@ -1,0 +1,20 @@
+{
+  "seed": 20260605,
+  "primary_metric": "ndcg@10",
+  "alpha_grid": [0.0, 0.1, 0.25, 0.5, 0.75, 0.9, 1.0],
+  "rrf_c_grid": [0, 10, 60, 100],
+  "rerank_depth_grid": [20, 50, 100],
+  "cross_encoder": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "cross_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "cross_max_length": 256,
+  "cross_batch_size": 64,
+  "cross_precision": "float32",
+  "ranking_depth": 1000,
+  "bootstrap_repeats": 10000,
+  "permutations": 10000,
+  "latency_repeats": 3,
+  "tie_break": "higher dense weight; c closest to 60; lower rerank depth",
+  "selection_split": "dev",
+  "test_status": "previously used benchmark; this extension is exploratory, not a new untouched test",
+  "annotation": "expand dev pool over all configurations before selection; expand test only for frozen selections; retain all earlier judgments"
+}

@@ -2,7 +2,7 @@
 """Pick memes for the validation set, stratified by template.
 
 Only memes that can get a sensible text query are eligible:
-  - caption present, 3..60 words, ASCII (English);
+  - caption present, 3..60 words, ASCII;
   - caption is not just the template name.
 
 Each template gets a share proportional to its size in the full dataset
@@ -36,7 +36,7 @@ def main() -> None:
     p.add_argument("--n", type=int, default=2000, help="total memes in the sample")
     p.add_argument("--min-per-template", type=int, default=3)
     p.add_argument("--test-share", type=float, default=0.5)
-    p.add_argument("--seed", type=int, default=42)
+    p.add_argument("--seed", type=int, default=20260605)
     p.add_argument("--out", type=Path, default=ROOT / "eval" / "memes_sample.jsonl")
     args = p.parse_args()
 

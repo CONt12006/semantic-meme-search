@@ -1,0 +1,122 @@
+[
+  {
+    "qid": "q21",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q22",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q23",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q24",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q25",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q26",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q27",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q28",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q29",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q30",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q31",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q32",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q33",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q34",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q35",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q36",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q37",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q38",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q39",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  },
+  {
+    "qid": "q40",
+    "recall@10": 1.0,
+    "scanned_vectors": 30000,
+    "vector_scores_including_centroids": 30128
+  }
+]

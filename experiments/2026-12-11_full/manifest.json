@@ -1,0 +1,200 @@
+{
+  "config": {
+    "seed": 20260605,
+    "corpus_size": null,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "max_seq_length": 256,
+    "batch_size": 128,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "rrf_c": 60,
+    "fusion_depth": 1000,
+    "nlist": 512,
+    "nprobe_grid": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      96,
+      128,
+      192,
+      256,
+      384,
+      512
+    ],
+    "permutations": 10000,
+    "alpha": 0.05,
+    "source_revision": "71ee775cfd5de410401c4e13d0e8f144c458511e",
+    "nlist_grid": [
+      128,
+      512,
+      1024
+    ],
+    "benchmark_repeats": 5,
+    "train_size": 100000,
+    "ranking_depth": 1000,
+    "selected_nlist": 1024,
+    "selected_nprobe": 384,
+    "nprobe_selection": "dev-only latency selection among recall@10 >= 0.95 candidates"
+  },
+  "corpus": {
+    "source": "https://github.com/schesa/ImgFlip575K_Dataset",
+    "source_revision": "71ee775cfd5de410401c4e13d0e8f144c458511e",
+    "raw_documents": 575948,
+    "seed": 20260605,
+    "eligible": 575948,
+    "documents": 575948,
+    "templates": 99,
+    "sha256": "ab04668bfe92f7b70654c31ac74c7eb6b04e01df2335cea4a363010af2e6fb5b",
+    "selection": "all original records; NFKC and whitespace cleanup only; no length/ASCII filtering or deduplication",
+    "images": "URLs retained; availability not checked; no image features used"
+  },
+  "queries_sha256": "df5fa23742fa89166201602fc2ce40f4cc01eda022c570be8dedbe3ebfbed69d",
+  "config_file_sha256": "fefb5832532b8331a76e6c9c82f7ae7c935d34a8c9e1dc8383704dba9104af68",
+  "hardware": {
+    "platform": "Linux-6.12.107+deb13-amd64-x86_64-with-glibc2.36",
+    "cpu": "",
+    "logical_cores": 48,
+    "device": "cuda",
+    "gpu": "Tesla V100-PCIE-32GB"
+  },
+  "packages": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.6.0",
+    "sentence-transformers": "3.4.1",
+    "transformers": "4.48.3"
+  },
+  "build": {
+    "queries": {
+      "seconds": 0.023067094385623932,
+      "cached": false,
+      "original_encoding": {
+        "device": "cuda:0",
+        "torch": "2.6.0+cu124",
+        "shape": [
+          40,
+          384
+        ],
+        "dtype": "float32",
+        "resumed_rows": 0,
+        "first_encoding_seconds": 0.022515045944601297
+      }
+    },
+    "template": {
+      "seconds": 187.2534658270888,
+      "cached": false,
+      "original_encoding": {
+        "device": "cuda:0",
+        "torch": "2.6.0+cu124",
+        "shape": [
+          575948,
+          384
+        ],
+        "dtype": "float32",
+        "resumed_rows": 0,
+        "first_encoding_seconds": 187.25268997997046
+      }
+    },
+    "caption": {
+      "seconds": 177.460514661856,
+      "cached": false,
+      "original_encoding": {
+        "device": "cuda:0",
+        "torch": "2.6.0+cu124",
+        "shape": [
+          575948,
+          384
+        ],
+        "dtype": "float32",
+        "resumed_rows": 0,
+        "first_encoding_seconds": 177.4596348167397
+      }
+    },
+    "bm25_seconds": 22.196775623131543
+  },
+  "embedding_cache": "60e0274c95ab9a1c",
+  "selected_ivf": {
+    "nlist": 1024,
+    "nprobe": 384,
+    "ann_recall@10": 0.95,
+    "mean_scanned_vectors": 257302.45,
+    "mean_vector_scores": 258326.45,
+    "index_bytes": 888540984,
+    "exact_bytes": 884656128,
+    "exact_mean_ms": 44.224819988012314,
+    "speedup_vs_exact": 1.622892826675236,
+    "p50_ms": 27.586541138589382,
+    "p95_ms": 30.905933724716306,
+    "p99_ms": 31.458611609414223,
+    "mean_ms": 27.250610305927694,
+    "qps": 36.696425833166565,
+    "build_or_load_seconds": 39.163502980954945
+  },
+  "evaluation": "all systems top1000; AP@1000/MRR@1000; graded pooled judgments; unjudged treated as 0",
+  "code_sha256": {
+    "src/memesearch/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/memesearch/ivf.py": "9bf2712ad289a50f476989f61a4360243c9969ea943eada895d889330b1a35f6",
+    "src/memesearch/metrics.py": "11c81ed9e6b5df0b4f3cf74343e4ea328bdb9d847491784f9a5ccbc8a8c228a2",
+    "src/memesearch/retrieval.py": "3f7afe83ff83bd015572254eec613ce3d3717d97359a13bd65111bd6309e1f8c",
+    "scripts/analyze_results.py": "093711bfd4813a7f049bf679de24e7d4e6e0694f8f49e52218d8673a3ca754a4",
+    "scripts/build_corpus.py": "caaf29c13b9ef3266be9279652c60e566494f5f6eabcdd0f4f9ee3a260ea35aa",
+    "scripts/demo.py": "0c215d38fe6934e68879af45810d1c98313f082fd2383e8331712280deaa5d42",
+    "scripts/diagnose_ivf.py": "341139d130699ae211b81b6a95a4f6e951652c53be5c9faa79d6c3181fddfe10",
+    "scripts/download_memes.py": "ff47105b4e1180143017eade030e012511e4c679660871125f4dea77fc23f142",
+    "scripts/make_val_sample.py": "e6afdf5a56baa0ae8ef337fa4d7cccd080e48383032771fe36b38308d9507eac",
+    "scripts/prepare_data.py": "3f73e764c2efa2cd4e6e7cf39071d6042a4c7f43c8effc986cdcb3fbf7410fd2",
+    "scripts/reproduce.py": "9c5e5d79dd09bba7f9a478340f78b17c4270c15f1d6ebd96fb577c3f203a268c",
+    "scripts/reproduce_full.py": "d5132b0361b4e98ec343b57f78bcff72763ab335575eefc57957f6e8e29ab0db",
+    "scripts/run_full.py": "f69717c4add1bae254f2a597fc9b244d92077080fd751de62e1e97f0ed9a6fad",
+    "scripts/run_search.py": "effed6c7dfe473c2cbf4f615a5da3551b3efb9d1e2026c5263c5a14d4510d419"
+  },
+  "status": "evaluated with supplied pooled qrels",
+  "qrels_sha256": "c260259a4551093998939a250a44272f9da7e76903c543ab81c078c3a146cd72",
+  "qrels_path": "eval/full_qrels.tsv",
+  "retrieval_code_sha256": {
+    "src/memesearch/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/memesearch/ivf.py": "9bf2712ad289a50f476989f61a4360243c9969ea943eada895d889330b1a35f6",
+    "src/memesearch/metrics.py": "11c81ed9e6b5df0b4f3cf74343e4ea328bdb9d847491784f9a5ccbc8a8c228a2",
+    "src/memesearch/retrieval.py": "3f7afe83ff83bd015572254eec613ce3d3717d97359a13bd65111bd6309e1f8c",
+    "scripts/analyze_results.py": "093711bfd4813a7f049bf679de24e7d4e6e0694f8f49e52218d8673a3ca754a4",
+    "scripts/build_corpus.py": "caaf29c13b9ef3266be9279652c60e566494f5f6eabcdd0f4f9ee3a260ea35aa",
+    "scripts/demo.py": "0c215d38fe6934e68879af45810d1c98313f082fd2383e8331712280deaa5d42",
+    "scripts/diagnose_ivf.py": "341139d130699ae211b81b6a95a4f6e951652c53be5c9faa79d6c3181fddfe10",
+    "scripts/download_memes.py": "ff47105b4e1180143017eade030e012511e4c679660871125f4dea77fc23f142",
+    "scripts/make_val_sample.py": "e6afdf5a56baa0ae8ef337fa4d7cccd080e48383032771fe36b38308d9507eac",
+    "scripts/prepare_data.py": "3f73e764c2efa2cd4e6e7cf39071d6042a4c7f43c8effc986cdcb3fbf7410fd2",
+    "scripts/reproduce.py": "9c5e5d79dd09bba7f9a478340f78b17c4270c15f1d6ebd96fb577c3f203a268c",
+    "scripts/reproduce_full.py": "d5132b0361b4e98ec343b57f78bcff72763ab335575eefc57957f6e8e29ab0db",
+    "scripts/run_full.py": "f69717c4add1bae254f2a597fc9b244d92077080fd751de62e1e97f0ed9a6fad",
+    "scripts/run_search.py": "c31cfd0670fb9b0b48c525abb9db7a3307b569538c465d23d06b5bdae54d76de"
+  },
+  "evaluation_code_sha256": {
+    "src/memesearch/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/memesearch/ivf.py": "9bf2712ad289a50f476989f61a4360243c9969ea943eada895d889330b1a35f6",
+    "src/memesearch/metrics.py": "11c81ed9e6b5df0b4f3cf74343e4ea328bdb9d847491784f9a5ccbc8a8c228a2",
+    "src/memesearch/retrieval.py": "3f7afe83ff83bd015572254eec613ce3d3717d97359a13bd65111bd6309e1f8c",
+    "scripts/analyze_results.py": "093711bfd4813a7f049bf679de24e7d4e6e0694f8f49e52218d8673a3ca754a4",
+    "scripts/build_corpus.py": "caaf29c13b9ef3266be9279652c60e566494f5f6eabcdd0f4f9ee3a260ea35aa",
+    "scripts/demo.py": "0c215d38fe6934e68879af45810d1c98313f082fd2383e8331712280deaa5d42",
+    "scripts/diagnose_ivf.py": "341139d130699ae211b81b6a95a4f6e951652c53be5c9faa79d6c3181fddfe10",
+    "scripts/download_memes.py": "ff47105b4e1180143017eade030e012511e4c679660871125f4dea77fc23f142",
+    "scripts/make_val_sample.py": "e6afdf5a56baa0ae8ef337fa4d7cccd080e48383032771fe36b38308d9507eac",
+    "scripts/prepare_data.py": "3f73e764c2efa2cd4e6e7cf39071d6042a4c7f43c8effc986cdcb3fbf7410fd2",
+    "scripts/reproduce.py": "9c5e5d79dd09bba7f9a478340f78b17c4270c15f1d6ebd96fb577c3f203a268c",
+    "scripts/reproduce_full.py": "d5132b0361b4e98ec343b57f78bcff72763ab335575eefc57957f6e8e29ab0db",
+    "scripts/run_full.py": "f69717c4add1bae254f2a597fc9b244d92077080fd751de62e1e97f0ed9a6fad",
+    "scripts/run_search.py": "effed6c7dfe473c2cbf4f615a5da3551b3efb9d1e2026c5263c5a14d4510d419"
+  },
+  "judgments": {
+    "current_pool_pairs": 1056,
+    "newly_judged": 998,
+    "prior_pairs_retained": 983,
+    "total": 1981,
+    "second_judges": 0
+  }
+}

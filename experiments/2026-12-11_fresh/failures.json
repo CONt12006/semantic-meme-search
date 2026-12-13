@@ -1,0 +1,602 @@
+[
+  {
+    "qid": "q39",
+    "query": "Evil Kermit telling me to procrastinate",
+    "baseline_ndcg@10": 0.08914118643637611,
+    "final_ndcg@10": 0.10235370494891942,
+    "top3": {
+      "baseline": [
+        {
+          "qid": "q39",
+          "split": "test",
+          "query": "Evil Kermit telling me to procrastinate",
+          "id": "2rwado",
+          "template": "Evil-Kermit",
+          "template_name": "Evil Kermit",
+          "text": "ME | ALSO ME",
+          "url": "https://i.imgflip.com/2rwado.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q39",
+          "split": "test",
+          "query": "Evil Kermit telling me to procrastinate",
+          "id": "2d5wyh",
+          "template": "Evil-Kermit",
+          "template_name": "Evil Kermit",
+          "text": "ME | 2AM THOUGHTS",
+          "url": "https://i.imgflip.com/2d5wyh.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q39",
+          "split": "test",
+          "query": "Evil Kermit telling me to procrastinate",
+          "id": "32k7a3",
+          "template": "Evil-Kermit",
+          "template_name": "Evil Kermit",
+          "text": "ME, WANTING TO WRITE ORIGINAL STUFF | ME, WANTING TO WRITE FANFICTION",
+          "url": "https://i.imgflip.com/32k7a3.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        }
+      ],
+      "final": [
+        {
+          "qid": "q39",
+          "split": "test",
+          "query": "Evil Kermit telling me to procrastinate",
+          "id": "2d5wyh",
+          "template": "Evil-Kermit",
+          "template_name": "Evil Kermit",
+          "text": "ME | 2AM THOUGHTS",
+          "url": "https://i.imgflip.com/2d5wyh.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q39",
+          "split": "test",
+          "query": "Evil Kermit telling me to procrastinate",
+          "id": "2rwado",
+          "template": "Evil-Kermit",
+          "template_name": "Evil Kermit",
+          "text": "ME | ALSO ME",
+          "url": "https://i.imgflip.com/2rwado.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q39",
+          "split": "test",
+          "query": "Evil Kermit telling me to procrastinate",
+          "id": "3x27fs",
+          "template": "Evil-Kermit",
+          "template_name": "Evil Kermit",
+          "text": "ME WHEN LIE: | WELCOME TO THE DARK SIDE ,MY FRIEND",
+          "url": "https://i.imgflip.com/3x27fs.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        }
+      ]
+    },
+    "relevant_examples": [
+      {
+        "qid": "q39",
+        "split": "test",
+        "query": "Evil Kermit telling me to procrastinate",
+        "id": "1ewqlv",
+        "template": "Evil-Kermit",
+        "template_name": "Evil Kermit",
+        "text": "KERMIT: I'LL GET UP EARLY AND CUT THE GRASS, PLANT A FRUIT TREE, WATER THE LAWN, WASH MY CAR, SAY HI TO MY NEIGHBORS | EVIL KERMIT: GET UP & WATCH SATURDAY MORNING CARTOONS, WATCH SOME NBA GAMES, SURF THE INTERNET, MAKE MEMES",
+        "url": "https://i.imgflip.com/1ewqlv.jpg",
+        "grade": 2,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "final_rank": 52
+      },
+      {
+        "qid": "q39",
+        "split": "test",
+        "query": "Evil Kermit telling me to procrastinate",
+        "id": "27alw7",
+        "template": "Evil-Kermit",
+        "template_name": "Evil Kermit",
+        "text": "COME EARLY TO LECTURE | COME LATE AND SAY A FAKE EXCUSE",
+        "url": "https://i.imgflip.com/27alw7.jpg",
+        "grade": 2,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "final_rank": 12
+      }
+    ]
+  },
+  {
+    "qid": "q38",
+    "query": "Grumpy Cat hates waking up early",
+    "baseline_ndcg@10": 0.19106521995484652,
+    "final_ndcg@10": 0.28216201293211285,
+    "top3": {
+      "baseline": [
+        {
+          "qid": "q38",
+          "split": "test",
+          "query": "Grumpy Cat hates waking up early",
+          "id": "3azo9z",
+          "template": "Drake-Hotline-Bling",
+          "template_name": "Drake Hotline Bling",
+          "text": "Going to bed early | Going to bed early then waking up three hours later wide awake",
+          "url": "https://i.imgflip.com/3azo9z.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q38",
+          "split": "test",
+          "query": "Grumpy Cat hates waking up early",
+          "id": "1heeyd",
+          "template": "Grumpy-Cat",
+          "template_name": "Grumpy Cat",
+          "text": "I HOPE YOU SLEEP LIKE A BABY | WAKING UP EVERY TWO HOURS AND CRYING",
+          "url": "https://i.imgflip.com/1heeyd.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q38",
+          "split": "test",
+          "query": "Grumpy Cat hates waking up early",
+          "id": "3ucpt6",
+          "template": "Inhaling-Seagull",
+          "template_name": "Inhaling Seagull",
+          "text": "ME WAKING UP NATURALLY | MY MOM WAKING ME UP | MY ALARM CLOCK WAKING ME UP | MY DAD WAKING ME UP",
+          "url": "https://i.imgflip.com/3ucpt6.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        }
+      ],
+      "final": [
+        {
+          "qid": "q38",
+          "split": "test",
+          "query": "Grumpy Cat hates waking up early",
+          "id": "1heeyd",
+          "template": "Grumpy-Cat",
+          "template_name": "Grumpy Cat",
+          "text": "I HOPE YOU SLEEP LIKE A BABY | WAKING UP EVERY TWO HOURS AND CRYING",
+          "url": "https://i.imgflip.com/1heeyd.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q38",
+          "split": "test",
+          "query": "Grumpy Cat hates waking up early",
+          "id": "28c8cy",
+          "template": "Grumpy-Cat",
+          "template_name": "Grumpy Cat",
+          "text": "I LIKE PEOPLE. WHEN THEY SHUT UP.",
+          "url": "https://i.imgflip.com/28c8cy.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q38",
+          "split": "test",
+          "query": "Grumpy Cat hates waking up early",
+          "id": "1zxzpv",
+          "template": "Grumpy-Cat",
+          "template_name": "Grumpy Cat",
+          "text": "NEVER MISS THE OPPURTUNITY | TO SHUT THE HELL UP",
+          "url": "https://i.imgflip.com/1zxzpv.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        }
+      ]
+    },
+    "relevant_examples": [
+      {
+        "qid": "q38",
+        "split": "test",
+        "query": "Grumpy Cat hates waking up early",
+        "id": "12u1zo",
+        "template": "Grumpy-Cat",
+        "template_name": "Grumpy Cat",
+        "text": "I HATE MORNING PEOPLE | AND MORNINGS AND PEOPLE",
+        "url": "https://i.imgflip.com/12u1zo.jpg",
+        "grade": 2,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "final_rank": 10
+      },
+      {
+        "qid": "q38",
+        "split": "test",
+        "query": "Grumpy Cat hates waking up early",
+        "id": "1409cu",
+        "template": "Grumpy-Cat",
+        "template_name": "Grumpy Cat",
+        "text": "GOOD MORNING LIFE IS BLA BLA BLA | GO SHOVE IT",
+        "url": "https://i.imgflip.com/1409cu.jpg",
+        "grade": 2,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "final_rank": 19
+      }
+    ]
+  },
+  {
+    "qid": "q30",
+    "query": "someone explaining an obvious joke and ruining it",
+    "baseline_ndcg@10": 0.13418527832718966,
+    "final_ndcg@10": 0.40244281652876374,
+    "top3": {
+      "baseline": [
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "12rsye",
+          "template": "And-everybody-loses-their-minds",
+          "template_name": "And everybody loses their minds",
+          "text": "SOMEONE SAYS A VIOLA JOKE, NO ONE BLINKS AN EYE | SOMEONE SAYS A VIOLIN JOKE, AND EVERYBODY LOSES THEIR MIND",
+          "url": "https://i.imgflip.com/12rsye.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "2kn1ta",
+          "template": "Mocking-Spongebob",
+          "template_name": "Mocking Spongebob",
+          "text": "HERE'S AN OBVIOUS LIE | YOUR LIFE",
+          "url": "https://i.imgflip.com/2kn1ta.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "2f7ngk",
+          "template": "Captain-Picard-Facepalm",
+          "template_name": "Captain Picard Facepalm",
+          "text": "THIS IS THE LOOK | WHEN SOMEONE STATES THE OBVIOUS",
+          "url": "https://i.imgflip.com/2f7ngk.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        }
+      ],
+      "final": [
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "2q1c6n",
+          "template": "Hide-the-Pain-Harold",
+          "template_name": "Hide the Pain Harold",
+          "text": "I just told a good joke on Facebook. Now someone is trying to start an argument with me.",
+          "url": "https://i.imgflip.com/2q1c6n.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "130z3p",
+          "template": "And-everybody-loses-their-minds",
+          "template_name": "And everybody loses their minds",
+          "text": "JOKE ABOUT DEFORMED PEOPLE, NOBODY CARES | JOKE ABOUT AUTISM, AND EVERYBODY LOSES THEIR MINDS",
+          "url": "https://i.imgflip.com/130z3p.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "hkchl",
+          "template": "Scumbag-Steve",
+          "template_name": "Scumbag Steve",
+          "text": "TELLS A YO MAMA JOKE TO AN ORPHAN",
+          "url": "https://i.imgflip.com/hkchl.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        }
+      ]
+    },
+    "relevant_examples": [
+      {
+        "qid": "q30",
+        "split": "test",
+        "query": "someone explaining an obvious joke and ruining it",
+        "id": "1yuuar",
+        "template": "Bad-Luck-Brian",
+        "template_name": "Bad Luck Brian",
+        "text": "MAKES A JOKE | STILL NOT FUNNY AFTER HE EXPLAINS IT",
+        "url": "https://i.imgflip.com/1yuuar.jpg",
+        "grade": 2,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "final_rank": 6
+      },
+      {
+        "qid": "q30",
+        "split": "test",
+        "query": "someone explaining an obvious joke and ruining it",
+        "id": "qf9fy",
+        "template": "And-everybody-loses-their-minds",
+        "template_name": "And everybody loses their minds",
+        "text": "ME WHEN I TRY TO EXPLAIN WHY A JOKE IS FUNNY",
+        "url": "https://i.imgflip.com/qf9fy.jpg",
+        "grade": 2,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "final_rank": 11
+      }
+    ]
+  },
+  {
+    "qid": "q35",
+    "query": "weekend work boss",
+    "baseline_ndcg@10": 0.4345840332767941,
+    "final_ndcg@10": 0.46588478173205883,
+    "top3": {
+      "baseline": [
+        {
+          "qid": "q35",
+          "split": "test",
+          "query": "weekend work boss",
+          "id": "26gqh4",
+          "template": "Left-Exit-12-Off-Ramp",
+          "template_name": "Left Exit 12 Off Ramp",
+          "text": "WORK | WEEKEND | THIS IS ME",
+          "url": "https://i.imgflip.com/26gqh4.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q35",
+          "split": "test",
+          "query": "weekend work boss",
+          "id": "15c1wv",
+          "template": "Aaaaand-Its-Gone",
+          "template_name": "Aaaaand Its Gone",
+          "text": "FRIDAY LEAVE WORK FOR A WEEKEND | ANNNNND IT'S GONE",
+          "url": "https://i.imgflip.com/15c1wv.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q35",
+          "split": "test",
+          "query": "weekend work boss",
+          "id": "hugbn",
+          "template": "Success-Kid",
+          "template_name": "Success Kid",
+          "text": "WORK ON MY BIRTHDAY? HALF DAY'D IT LIKE A BOSS!!",
+          "url": "https://i.imgflip.com/hugbn.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        }
+      ],
+      "final": [
+        {
+          "qid": "q35",
+          "split": "test",
+          "query": "weekend work boss",
+          "id": "26gqh4",
+          "template": "Left-Exit-12-Off-Ramp",
+          "template_name": "Left Exit 12 Off Ramp",
+          "text": "WORK | WEEKEND | THIS IS ME",
+          "url": "https://i.imgflip.com/26gqh4.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q35",
+          "split": "test",
+          "query": "weekend work boss",
+          "id": "hugbn",
+          "template": "Success-Kid",
+          "template_name": "Success Kid",
+          "text": "WORK ON MY BIRTHDAY? HALF DAY'D IT LIKE A BOSS!!",
+          "url": "https://i.imgflip.com/hugbn.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q35",
+          "split": "test",
+          "query": "weekend work boss",
+          "id": "14uivi",
+          "template": "The-Most-Interesting-Man-In-The-World",
+          "template_name": "The Most Interesting Man In The World",
+          "text": "I DON'T ALWAYS SLACK OFF AT WORK, BUT WHEN I DO | IT'S ON FRIDAY BEFORE A THREE-DAY WEEKEND",
+          "url": "https://i.imgflip.com/14uivi.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        }
+      ]
+    },
+    "relevant_examples": [
+      {
+        "qid": "q35",
+        "split": "test",
+        "query": "weekend work boss",
+        "id": "2wjym2",
+        "template": "That-Would-Be-Great",
+        "template_name": "That Would Be Great",
+        "text": "IF I COULD GET EARLY FROM WORK WITH NO MORE WORK FOR THE WEEKEND | THAT WOULD BE GREAT",
+        "url": "https://i.imgflip.com/2wjym2.jpg",
+        "grade": 2,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "final_rank": 4
+      },
+      {
+        "qid": "q35",
+        "split": "test",
+        "query": "weekend work boss",
+        "id": "3p16v2",
+        "template": "Running-Away-Balloon",
+        "template_name": "Running Away Balloon",
+        "text": "FRIDAY NIGHT | ME | FRIDAY NIGHT | OFF DUTY JOB | ME",
+        "url": "https://i.imgflip.com/3p16v2.jpg",
+        "grade": 2,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "final_rank": 51
+      }
+    ]
+  },
+  {
+    "qid": "q23",
+    "query": "starting a diet and immediately eating junk food",
+    "baseline_ndcg@10": 0.36198127396962954,
+    "final_ndcg@10": 0.5195446424052488,
+    "top3": {
+      "baseline": [
+        {
+          "qid": "q23",
+          "split": "test",
+          "query": "starting a diet and immediately eating junk food",
+          "id": "28zc1e",
+          "template": "Expanding-Brain",
+          "template_name": "Expanding Brain",
+          "text": "EATING HOME | EATING AT RESTAURANT | EATING JUNK FOOD | EATING TRASH!",
+          "url": "https://i.imgflip.com/28zc1e.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q23",
+          "split": "test",
+          "query": "starting a diet and immediately eating junk food",
+          "id": "3r9tj2",
+          "template": "Drake-Hotline-Bling",
+          "template_name": "Drake Hotline Bling",
+          "text": "eating bats and other out of the ordinary things | eating normal food",
+          "url": "https://i.imgflip.com/3r9tj2.jpg",
+          "grade": 0,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q23",
+          "split": "test",
+          "query": "starting a diet and immediately eating junk food",
+          "id": "z2kex",
+          "template": "Success-Kid",
+          "template_name": "Success Kid",
+          "text": "WHEN SOMEONE EATS YOUR DIET FOOD...",
+          "url": "https://i.imgflip.com/z2kex.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        }
+      ],
+      "final": [
+        {
+          "qid": "q23",
+          "split": "test",
+          "query": "starting a diet and immediately eating junk food",
+          "id": "z2kex",
+          "template": "Success-Kid",
+          "template_name": "Success Kid",
+          "text": "WHEN SOMEONE EATS YOUR DIET FOOD...",
+          "url": "https://i.imgflip.com/z2kex.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q23",
+          "split": "test",
+          "query": "starting a diet and immediately eating junk food",
+          "id": "28zc1e",
+          "template": "Expanding-Brain",
+          "template_name": "Expanding Brain",
+          "text": "EATING HOME | EATING AT RESTAURANT | EATING JUNK FOOD | EATING TRASH!",
+          "url": "https://i.imgflip.com/28zc1e.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        },
+        {
+          "qid": "q23",
+          "split": "test",
+          "query": "starting a diet and immediately eating junk food",
+          "id": "ya9q6",
+          "template": "That-Would-Be-Great",
+          "template_name": "That Would Be Great",
+          "text": "HEY SCIENTISTS IF YOU COULD CREATE A PILL TO MAKE US SKINNY AND CRAVE DIET FOOD | THAT'D BE GREAT!!!",
+          "url": "https://i.imgflip.com/ya9q6.jpg",
+          "grade": 1,
+          "judgment_basis": "caption and template name; no image inspection",
+          "second_review": false
+        }
+      ]
+    },
+    "relevant_examples": [
+      {
+        "qid": "q23",
+        "split": "test",
+        "query": "starting a diet and immediately eating junk food",
+        "id": "2tuw88",
+        "template": "Left-Exit-12-Off-Ramp",
+        "template_name": "Left Exit 12 Off Ramp",
+        "text": "YOUR DIET | TACO BELL",
+        "url": "https://i.imgflip.com/2tuw88.jpg",
+        "grade": 2,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "final_rank": 15
+      },
+      {
+        "qid": "q23",
+        "split": "test",
+        "query": "starting a diet and immediately eating junk food",
+        "id": "13fm8t",
+        "template": "Picard-Wtf",
+        "template_name": "Picard Wtf",
+        "text": "HOW THE HELL CAN PIZZA BE JUNK FOOD? ITS GOT ALL FIVE FOOD GROUPS!!!",
+        "url": "https://i.imgflip.com/13fm8t.jpg",
+        "grade": 1,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "final_rank": 4
+      }
+    ]
+  }
+]

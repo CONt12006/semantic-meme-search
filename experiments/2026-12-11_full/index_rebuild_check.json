@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "centroids_equal": true,
+    "lists_equal": true,
+    "offsets_equal": true,
+    "all_40_top1000_equal": true
+  },
+  "seconds": 37.93673343677074,
+  "seed": 20260605,
+  "nlist": 1024,
+  "nprobe": 384,
+  "note": "selected IVF retrained independently from the same complete GPU embeddings; no relevance judgments used"
+}

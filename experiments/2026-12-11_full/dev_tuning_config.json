@@ -1,0 +1,39 @@
+{
+  "seed": 20260605,
+  "corpus_size": null,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "max_seq_length": 256,
+  "batch_size": 128,
+  "bm25_k1": 1.2,
+  "bm25_b": 0.75,
+  "rrf_c": 60,
+  "fusion_depth": 1000,
+  "nlist": 512,
+  "nprobe_grid": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    96,
+    128,
+    192,
+    256,
+    384,
+    512
+  ],
+  "permutations": 10000,
+  "alpha": 0.05,
+  "source_revision": "71ee775cfd5de410401c4e13d0e8f144c458511e",
+  "nlist_grid": [
+    128,
+    512,
+    1024
+  ],
+  "benchmark_repeats": 5,
+  "train_size": 100000,
+  "ranking_depth": 1000
+}

@@ -1,0 +1,30 @@
+{
+  "reference_run": "experiments/2026-12-11_full",
+  "fixed_configuration_run": "experiments/2026-12-11_full_verified",
+  "checks": {
+    "runs.json.gz": true,
+    "pool.jsonl": true,
+    "metrics.json": true,
+    "per_query.json": true,
+    "significance.json": true
+  },
+  "config_sha256": "06f0bffa0a7f38647295d5715402a816017aa820a6cb2314d20ca2e8278f2aae",
+  "runs_sha256": "b4d607e5748540132ee5b13f7300973c7d418e64557e9b27d26e99a9098ce2db",
+  "metrics_sha256": "21af8c15d7390ff8f4518023aa91c9a5de83832b44314ae3c099847fb250c14f",
+  "note": "second run reuses fully encoded GPU embeddings and stored index; BM25 and rankings rebuilt; frozen nlist/nprobe; latency not expected to match",
+  "independent_ivf_rebuild": {
+    "checks": {
+      "centroids_equal": true,
+      "lists_equal": true,
+      "offsets_equal": true,
+      "all_40_top1000_equal": true
+    },
+    "seconds": 37.93673343677074,
+    "seed": 20260605,
+    "nlist": 1024,
+    "nprobe": 384,
+    "note": "selected IVF retrained independently from the same complete GPU embeddings; no relevance judgments used"
+  },
+  "qrels_sha256": "c260259a4551093998939a250a44272f9da7e76903c543ab81c078c3a146cd72",
+  "evaluation_environment": "same Linux Python 3.12.14 environment as retrieval"
+}

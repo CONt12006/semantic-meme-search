@@ -1,0 +1,122 @@
+[
+  {
+    "qid": "q21",
+    "recall@10": 1.0,
+    "scanned_vectors": 268128,
+    "vector_scores_including_centroids": 269152
+  },
+  {
+    "qid": "q22",
+    "recall@10": 1.0,
+    "scanned_vectors": 274519,
+    "vector_scores_including_centroids": 275543
+  },
+  {
+    "qid": "q23",
+    "recall@10": 1.0,
+    "scanned_vectors": 208927,
+    "vector_scores_including_centroids": 209951
+  },
+  {
+    "qid": "q24",
+    "recall@10": 1.0,
+    "scanned_vectors": 247814,
+    "vector_scores_including_centroids": 248838
+  },
+  {
+    "qid": "q25",
+    "recall@10": 1.0,
+    "scanned_vectors": 236372,
+    "vector_scores_including_centroids": 237396
+  },
+  {
+    "qid": "q26",
+    "recall@10": 1.0,
+    "scanned_vectors": 245139,
+    "vector_scores_including_centroids": 246163
+  },
+  {
+    "qid": "q27",
+    "recall@10": 0.9,
+    "scanned_vectors": 289291,
+    "vector_scores_including_centroids": 290315
+  },
+  {
+    "qid": "q28",
+    "recall@10": 0.8,
+    "scanned_vectors": 254312,
+    "vector_scores_including_centroids": 255336
+  },
+  {
+    "qid": "q29",
+    "recall@10": 0.9,
+    "scanned_vectors": 232495,
+    "vector_scores_including_centroids": 233519
+  },
+  {
+    "qid": "q30",
+    "recall@10": 1.0,
+    "scanned_vectors": 325578,
+    "vector_scores_including_centroids": 326602
+  },
+  {
+    "qid": "q31",
+    "recall@10": 0.8,
+    "scanned_vectors": 251455,
+    "vector_scores_including_centroids": 252479
+  },
+  {
+    "qid": "q32",
+    "recall@10": 1.0,
+    "scanned_vectors": 219433,
+    "vector_scores_including_centroids": 220457
+  },
+  {
+    "qid": "q33",
+    "recall@10": 0.9,
+    "scanned_vectors": 297468,
+    "vector_scores_including_centroids": 298492
+  },
+  {
+    "qid": "q34",
+    "recall@10": 0.9,
+    "scanned_vectors": 219408,
+    "vector_scores_including_centroids": 220432
+  },
+  {
+    "qid": "q35",
+    "recall@10": 1.0,
+    "scanned_vectors": 325011,
+    "vector_scores_including_centroids": 326035
+  },
+  {
+    "qid": "q36",
+    "recall@10": 1.0,
+    "scanned_vectors": 308005,
+    "vector_scores_including_centroids": 309029
+  },
+  {
+    "qid": "q37",
+    "recall@10": 1.0,
+    "scanned_vectors": 233017,
+    "vector_scores_including_centroids": 234041
+  },
+  {
+    "qid": "q38",
+    "recall@10": 1.0,
+    "scanned_vectors": 279333,
+    "vector_scores_including_centroids": 280357
+  },
+  {
+    "qid": "q39",
+    "recall@10": 1.0,
+    "scanned_vectors": 315224,
+    "vector_scores_including_centroids": 316248
+  },
+  {
+    "qid": "q40",
+    "recall@10": 1.0,
+    "scanned_vectors": 297953,
+    "vector_scores_including_centroids": 298977
+  }
+]

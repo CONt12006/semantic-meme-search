@@ -1,0 +1,49 @@
+{
+  "labels_sha256": "e0c96f64741a25153bc0d716e411b7a59e42e421420bee95aa2bf34f05ea110b",
+  "judged_pairs": 2157,
+  "selection_sha256": "05296ea4e09119e934bb0b299dac4532bf409a5d79ddc98de000f1626bae53ea",
+  "top10_coverage": {
+    "baseline": {
+      "top10_pairs": 400,
+      "judged_top10_pairs": 400
+    },
+    "neural": {
+      "top10_pairs": 400,
+      "judged_top10_pairs": 400
+    },
+    "hybrid": {
+      "top10_pairs": 400,
+      "judged_top10_pairs": 400
+    },
+    "final": {
+      "top10_pairs": 400,
+      "judged_top10_pairs": 400
+    },
+    "ablation_caption_only": {
+      "top10_pairs": 400,
+      "judged_top10_pairs": 400
+    },
+    "ablation_no_bm25": {
+      "top10_pairs": 400,
+      "judged_top10_pairs": 400
+    },
+    "selected_linear": {
+      "top10_pairs": 400,
+      "judged_top10_pairs": 400
+    },
+    "selected_rrf": {
+      "top10_pairs": 400,
+      "judged_top10_pairs": 400
+    },
+    "selected_cross": {
+      "top10_pairs": 400,
+      "judged_top10_pairs": 400
+    }
+  },
+  "test_queries": 20,
+  "second_judges": 0,
+  "test_status": "exploratory extension of previously used benchmark",
+  "holm_family": "three dev-selected variants vs each reference; nDCG@10 only",
+  "bootstrap": "paired query resampling; percentile interval; 10000 samples; seed 20260605",
+  "unjudged": "treated as nonrelevant; MAP and recall refer to pooled known relevant documents"
+}

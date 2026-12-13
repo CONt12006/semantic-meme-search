@@ -1,0 +1,96 @@
+{
+  "dev": {
+    "baseline": {
+      "success@1_grade2": 0.35,
+      "mrr@1000_grade2": 0.4817177437744814,
+      "map@1000_grade2": 0.2056257497786266
+    },
+    "neural": {
+      "success@1_grade2": 0.65,
+      "mrr@1000_grade2": 0.6884815419924534,
+      "map@1000_grade2": 0.39584713930956145
+    },
+    "hybrid": {
+      "success@1_grade2": 0.55,
+      "mrr@1000_grade2": 0.6432729616062949,
+      "map@1000_grade2": 0.3996563684963517
+    },
+    "final": {
+      "success@1_grade2": 0.55,
+      "mrr@1000_grade2": 0.6444790652385588,
+      "map@1000_grade2": 0.3755369515726489
+    },
+    "ablation_caption_only": {
+      "success@1_grade2": 0.5,
+      "mrr@1000_grade2": 0.5735153388278389,
+      "map@1000_grade2": 0.25869542769541076
+    },
+    "ablation_no_bm25": {
+      "success@1_grade2": 0.6,
+      "mrr@1000_grade2": 0.6555887825624668,
+      "map@1000_grade2": 0.3642039008914178
+    },
+    "selected_linear": {
+      "success@1_grade2": 0.65,
+      "mrr@1000_grade2": 0.6884815419924534,
+      "map@1000_grade2": 0.39584713930956145
+    },
+    "selected_rrf": {
+      "success@1_grade2": 0.65,
+      "mrr@1000_grade2": 0.6884815419924534,
+      "map@1000_grade2": 0.39584713930956145
+    },
+    "selected_cross": {
+      "success@1_grade2": 0.65,
+      "mrr@1000_grade2": 0.7218148753257868,
+      "map@1000_grade2": 0.46079649894070285
+    }
+  },
+  "test": {
+    "baseline": {
+      "success@1_grade2": 0.5,
+      "mrr@1000_grade2": 0.6230134580544977,
+      "map@1000_grade2": 0.26741194352541203
+    },
+    "neural": {
+      "success@1_grade2": 0.75,
+      "mrr@1000_grade2": 0.8238095238095238,
+      "map@1000_grade2": 0.4362707395133212
+    },
+    "hybrid": {
+      "success@1_grade2": 0.7,
+      "mrr@1000_grade2": 0.7503968253968253,
+      "map@1000_grade2": 0.45779873651859393
+    },
+    "final": {
+      "success@1_grade2": 0.65,
+      "mrr@1000_grade2": 0.7256975867269985,
+      "map@1000_grade2": 0.41595101127716705
+    },
+    "ablation_caption_only": {
+      "success@1_grade2": 0.55,
+      "mrr@1000_grade2": 0.6115047313797313,
+      "map@1000_grade2": 0.3145363914049961
+    },
+    "ablation_no_bm25": {
+      "success@1_grade2": 0.7,
+      "mrr@1000_grade2": 0.7988095238095237,
+      "map@1000_grade2": 0.3866101200603055
+    },
+    "selected_linear": {
+      "success@1_grade2": 0.75,
+      "mrr@1000_grade2": 0.8238095238095238,
+      "map@1000_grade2": 0.4362707395133212
+    },
+    "selected_rrf": {
+      "success@1_grade2": 0.75,
+      "mrr@1000_grade2": 0.8238095238095238,
+      "map@1000_grade2": 0.4362707395133212
+    },
+    "selected_cross": {
+      "success@1_grade2": 0.7,
+      "mrr@1000_grade2": 0.7716666666666667,
+      "map@1000_grade2": 0.4454158632404985
+    }
+  }
+}

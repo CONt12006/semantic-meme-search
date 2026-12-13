@@ -1,0 +1,98 @@
+[
+  {
+    "nprobe": 1,
+    "ann_recall@10": 0.255,
+    "mean_scanned_vectors": 233.65,
+    "mean_vector_scores_including_centroids": 361.65,
+    "index_bytes": 46396608,
+    "p50_ms": 0.09604200022295117,
+    "p95_ms": 0.15089378866832703,
+    "p99_ms": 0.1530787389492616,
+    "mean_ms": 0.09083114564418793,
+    "qps": 11009.43947043552
+  },
+  {
+    "nprobe": 2,
+    "ann_recall@10": 0.39499999999999996,
+    "mean_scanned_vectors": 458.8,
+    "mean_vector_scores_including_centroids": 586.8,
+    "index_bytes": 46396608,
+    "p50_ms": 0.12379148392938077,
+    "p95_ms": 0.21152289700694385,
+    "p99_ms": 0.23657097131945187,
+    "mean_ms": 0.13053555449005216,
+    "qps": 7660.74809201663
+  },
+  {
+    "nprobe": 4,
+    "ann_recall@10": 0.45499999999999996,
+    "mean_scanned_vectors": 890.25,
+    "mean_vector_scores_including_centroids": 1018.25,
+    "index_bytes": 46396608,
+    "p50_ms": 0.1976249914150685,
+    "p95_ms": 0.2828131313435734,
+    "p99_ms": 0.3679962432943283,
+    "mean_ms": 0.19952284637838602,
+    "qps": 5011.957368047694
+  },
+  {
+    "nprobe": 8,
+    "ann_recall@10": 0.575,
+    "mean_scanned_vectors": 1846.1,
+    "mean_vector_scores_including_centroids": 1974.1,
+    "index_bytes": 46396608,
+    "p50_ms": 0.3865209873765707,
+    "p95_ms": 0.7569580862764269,
+    "p99_ms": 0.8044588018674402,
+    "mean_ms": 0.4371396527858451,
+    "qps": 2287.5984679657977
+  },
+  {
+    "nprobe": 16,
+    "ann_recall@10": 0.7,
+    "mean_scanned_vectors": 4079.5,
+    "mean_vector_scores_including_centroids": 4207.5,
+    "index_bytes": 46396608,
+    "p50_ms": 1.045854005496949,
+    "p95_ms": 1.4714208169607446,
+    "p99_ms": 1.4892169408267364,
+    "mean_ms": 1.0794081958010793,
+    "qps": 926.4335808177307
+  },
+  {
+    "nprobe": 32,
+    "ann_recall@10": 0.845,
+    "mean_scanned_vectors": 8213.35,
+    "mean_vector_scores_including_centroids": 8341.35,
+    "index_bytes": 46396608,
+    "p50_ms": 2.5535415043123066,
+    "p95_ms": 3.1536419235635558,
+    "p99_ms": 4.249561155447735,
+    "mean_ms": 2.657768747303635,
+    "qps": 376.25545902536555
+  },
+  {
+    "nprobe": 64,
+    "ann_recall@10": 0.9199999999999999,
+    "mean_scanned_vectors": 16116.65,
+    "mean_vector_scores_including_centroids": 16244.65,
+    "index_bytes": 46396608,
+    "p50_ms": 5.446957977255806,
+    "p95_ms": 8.578468489577062,
+    "p99_ms": 8.818027312518097,
+    "mean_ms": 5.811587444623001,
+    "qps": 172.07002553583192
+  },
+  {
+    "nprobe": 128,
+    "ann_recall@10": 1.0,
+    "mean_scanned_vectors": 30000.0,
+    "mean_vector_scores_including_centroids": 30128.0,
+    "index_bytes": 46396608,
+    "p50_ms": 10.12795849237591,
+    "p95_ms": 10.915863941772844,
+    "p99_ms": 15.416172781842754,
+    "mean_ms": 10.497316651162691,
+    "qps": 95.26244022459198
+  }
+]

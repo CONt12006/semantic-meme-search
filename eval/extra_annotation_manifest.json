@@ -1,0 +1,23 @@
+{
+  "prior_pairs": 1981,
+  "new_dev_pairs": 142,
+  "new_test_pairs": 34,
+  "total_pairs": 2157,
+  "grades": {
+    "0": 946,
+    "2": 495,
+    "1": 716
+  },
+  "second_review": false,
+  "judgment_basis": "caption and template name; no image inspection",
+  "dev_pool_pairs": 598,
+  "test_pool_pairs": 266,
+  "dev_pool_sha256": "ac0d4432cc0dbc4c12e53946bc369d7062dcb4545a736b21bbc0c740d98ccf15",
+  "test_pool_sha256": "90ad4bb676c90317d9f2405cc6c8ab43532351619a1265791d0d2e864b581ceb",
+  "dev_labels_sha256": "d8d5b58aee60ffc024850b79c35e2fe0bd064b227632ceeeac6f380fd49afab1",
+  "labels_sha256": "e0c96f64741a25153bc0d716e411b7a59e42e421420bee95aa2bf34f05ea110b",
+  "frozen_selection_sha256": "05296ea4e09119e934bb0b299dac4532bf409a5d79ddc98de000f1626bae53ea",
+  "prior_labels_sha256": "bdca09adf9b17f8e9292ac9b34046783fd514e1d9bbf62b5664342c1e28c6196",
+  "protocol": "dev pool across all 38 settings judged before dev selection; test pool only frozen selected settings; previous judgments retained verbatim; new pairs shuffled without method rank or score",
+  "test_status": "exploratory extension of previously used benchmark"
+}

@@ -1,0 +1,40 @@
+{"qid": "q01", "split": "dev", "type": "situation", "query": "trying to finish homework but watching videos instead", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q02", "split": "dev", "type": "situation", "query": "pretending to understand what the teacher is explaining", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q03", "split": "dev", "type": "situation", "query": "being broke right after getting paid", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q04", "split": "dev", "type": "situation", "query": "forgetting why I walked into a room", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q05", "split": "dev", "type": "situation", "query": "making a bad decision even though I know better", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q06", "split": "dev", "type": "situation", "query": "waiting for a friend who is always late", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q07", "split": "dev", "type": "situation", "query": "the internet stops working when I need it most", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q08", "split": "dev", "type": "situation", "query": "everyone enjoying a party while I feel uncomfortable", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q09", "split": "dev", "type": "situation", "query": "getting blamed for something someone else did", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q10", "split": "dev", "type": "situation", "query": "finally succeeding after failing many times", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q11", "split": "dev", "type": "keywords", "query": "monday morning coffee", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q12", "split": "dev", "type": "keywords", "query": "math exam panic", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q13", "split": "dev", "type": "keywords", "query": "video game lag", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q14", "split": "dev", "type": "keywords", "query": "alarm snooze sleep", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q15", "split": "dev", "type": "keywords", "query": "slow computer update", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q16", "split": "dev", "type": "template", "query": "Drake rejecting homework and choosing video games", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q17", "split": "dev", "type": "template", "query": "Two Buttons choosing between sleep and studying", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q18", "split": "dev", "type": "template", "query": "Bad Luck Brian unlucky at school", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q19", "split": "dev", "type": "template", "query": "Success Kid passing an exam", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q20", "split": "dev", "type": "template", "query": "First World Problems complaining about wifi", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q21", "split": "test", "type": "situation", "query": "opening the fridge again even though there is nothing new", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q22", "split": "test", "type": "situation", "query": "my parents asking me to fix their computer", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q23", "split": "test", "type": "situation", "query": "starting a diet and immediately eating junk food", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q24", "split": "test", "type": "situation", "query": "a meeting that could have been an email", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q25", "split": "test", "type": "situation", "query": "buying a game and never actually playing it", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q26", "split": "test", "type": "situation", "query": "studying all night but forgetting everything during the exam", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q27", "split": "test", "type": "situation", "query": "getting excited when someone finally replies to my message", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q28", "split": "test", "type": "situation", "query": "the whole group taking credit for one persons work", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q29", "split": "test", "type": "situation", "query": "being tired all day but unable to sleep at night", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q30", "split": "test", "type": "situation", "query": "someone explaining an obvious joke and ruining it", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q31", "split": "test", "type": "keywords", "query": "printer not working", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q32", "split": "test", "type": "keywords", "query": "forgot password reset", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q33", "split": "test", "type": "keywords", "query": "spoiler movie ending", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q34", "split": "test", "type": "keywords", "query": "online class microphone", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q35", "split": "test", "type": "keywords", "query": "weekend work boss", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q36", "split": "test", "type": "template", "query": "Futurama Fry unsure if someone is joking or serious", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q37", "split": "test", "type": "template", "query": "One Does Not Simply finish homework on time", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q38", "split": "test", "type": "template", "query": "Grumpy Cat hates waking up early", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q39", "split": "test", "type": "template", "query": "Evil Kermit telling me to procrastinate", "origin": "composed plausible search intent; not collected user logs"}
+{"qid": "q40", "split": "test", "type": "template", "query": "Hide the Pain Harold smiling at work problems", "origin": "composed plausible search intent; not collected user logs"}

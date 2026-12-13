@@ -1,0 +1,26 @@
+{
+  "selected": {
+    "linear": "linear_a1",
+    "rrf": "rrf_a1_c60",
+    "cross": "cross_top20"
+  },
+  "settings": {
+    "linear": {
+      "family": "linear",
+      "alpha": 1.0
+    },
+    "rrf": {
+      "family": "rrf",
+      "alpha": 1.0,
+      "c": 60
+    },
+    "cross": {
+      "family": "cross",
+      "depth": 20
+    }
+  },
+  "criterion": "maximum dev nDCG@10 after dev pool expansion",
+  "dev_labels_sha256": "d8d5b58aee60ffc024850b79c35e2fe0bd064b227632ceeeac6f380fd49afab1",
+  "variants_sha256": "1fae3b272389cb328d4d5b60d2070a5f04a83f95a3e570535f3a0a0f53dcd217",
+  "test_status": "selection frozen before new test labels"
+}

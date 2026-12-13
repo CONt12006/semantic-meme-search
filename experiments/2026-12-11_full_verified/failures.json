@@ -1,0 +1,642 @@
+[
+  {
+    "qid": "q25",
+    "query": "buying a game and never actually playing it",
+    "baseline_ndcg@10": 0.05459357953625849,
+    "final_ndcg@10": 0.11171908502097283,
+    "top3": {
+      "baseline": [
+        {
+          "qid": "q25",
+          "split": "test",
+          "query": "buying a game and never actually playing it",
+          "id": "2gd4dz",
+          "template": "Expanding-Brain",
+          "template_name": "Expanding Brain",
+          "text": "WATCHING YOUTUBERS PLAY A GAME | ACTUALLY PLAYING THE GAME | PLAYING THE GAME AND ALL THE MINIGAMES | MATPAT",
+          "url": "https://i.imgflip.com/2gd4dz.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q25",
+          "split": "test",
+          "query": "buying a game and never actually playing it",
+          "id": "3ee9g7",
+          "template": "Expanding-Brain",
+          "template_name": "Expanding Brain",
+          "text": "PLAYING EDUCATIONAL GAMES | PLAYING FREE GAMES | BUYING A GAME | JOINING E SPORT TEAM",
+          "url": "https://i.imgflip.com/3ee9g7.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q25",
+          "split": "test",
+          "query": "buying a game and never actually playing it",
+          "id": "3pre62",
+          "template": "Expanding-Brain",
+          "template_name": "Expanding Brain",
+          "text": "BUYING A GAME TO PLAY ON NINTENDO | BUYING A GAME TO PLAY ON PLAYSTATION | BUYING A GAME TO PLAY ON X-BOX | BUYING A GAME TO PLAY ON STEAM",
+          "url": "https://i.imgflip.com/3pre62.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "reused from 30000-document pool"
+        }
+      ],
+      "final": [
+        {
+          "qid": "q25",
+          "split": "test",
+          "query": "buying a game and never actually playing it",
+          "id": "2em87f",
+          "template": "But-Thats-None-Of-My-Business",
+          "template_name": "But That's None Of My Business",
+          "text": "EVERYBODY 'S PLAYING THE LATEST GAME THAT COSTS HUNDEREDS OF DOLLARS. AND I'M PLAYING AN OLDER GAME I NEVER PLAYED AND GOT FOR 5-10 BUCKS.",
+          "url": "https://i.imgflip.com/2em87f.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q25",
+          "split": "test",
+          "query": "buying a game and never actually playing it",
+          "id": "2swsb6",
+          "template": "Two-Buttons",
+          "template_name": "Two Buttons",
+          "text": "buying a 20 dollar game that is good | Buying a 100 dollar game that is trash",
+          "url": "https://i.imgflip.com/2swsb6.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q25",
+          "split": "test",
+          "query": "buying a game and never actually playing it",
+          "id": "3pre62",
+          "template": "Expanding-Brain",
+          "template_name": "Expanding Brain",
+          "text": "BUYING A GAME TO PLAY ON NINTENDO | BUYING A GAME TO PLAY ON PLAYSTATION | BUYING A GAME TO PLAY ON X-BOX | BUYING A GAME TO PLAY ON STEAM",
+          "url": "https://i.imgflip.com/3pre62.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "reused from 30000-document pool"
+        }
+      ]
+    },
+    "relevant_examples": [
+      {
+        "qid": "q25",
+        "split": "test",
+        "query": "buying a game and never actually playing it",
+        "id": "21pwe2",
+        "template": "First-World-Problems",
+        "template_name": "First World Problems",
+        "text": "GOT A NEW VIDEO GAME FOR CHRISTMAS | IT CAN'T RUN ON MY NEW COMPUTER",
+        "url": "https://i.imgflip.com/21pwe2.jpg",
+        "grade": 2,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "label_origin": "previously judged pair retained outside the new top10 pool",
+        "final_rank": 214
+      },
+      {
+        "qid": "q25",
+        "split": "test",
+        "query": "buying a game and never actually playing it",
+        "id": "220gjd",
+        "template": "Ill-Just-Wait-Here",
+        "template_name": "I'll Just Wait Here",
+        "text": "BUYING MINECRAFT | PLAYING MINECRAFT",
+        "url": "https://i.imgflip.com/220gjd.jpg",
+        "grade": 2,
+        "second_review": false,
+        "judgment_basis": "caption and template name; no image inspection",
+        "label_origin": "reused from 30000-document pool",
+        "final_rank": 17
+      }
+    ]
+  },
+  {
+    "qid": "q30",
+    "query": "someone explaining an obvious joke and ruining it",
+    "baseline_ndcg@10": 0.11129560074466496,
+    "final_ndcg@10": 0.43994982304877955,
+    "top3": {
+      "baseline": [
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "19esns",
+          "template": "Face-You-Make-Robert-Downey-Jr",
+          "template_name": "Face You Make Robert Downey Jr",
+          "text": "THE FACE YOU MAKE | WHEN YOU SAY AN OBVIOUS JOKE AND NO ONE LAUGHS.",
+          "url": "https://i.imgflip.com/19esns.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "hfqpp",
+          "template": "Jack-Sparrow-Being-Chased",
+          "template_name": "Jack Sparrow Being Chased",
+          "text": "WHEN YOU MAKE AN OBVIOUS REPOST AND SUBMIT IT",
+          "url": "https://i.imgflip.com/hfqpp.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "wyv5g",
+          "template": "Futurama-Fry",
+          "template_name": "Futurama Fry",
+          "text": "IF MODS WILL TRY TO DISAPPROVE OBVIOUS REPOSTS.... AND IT STILL GETS THROUGH.. MAYBE ITS NOT AN OBVIOUS REPOST...",
+          "url": "https://i.imgflip.com/wyv5g.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        }
+      ],
+      "final": [
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "rnvpi",
+          "template": "Awkward-Moment-Sealion",
+          "template_name": "Awkward Moment Sealion",
+          "text": "WHEN SOMEONE TELLS A JOKE AND EVERYONE LAUGHS BUT YOU DON'T UNDERSTAND THE JOKE",
+          "url": "https://i.imgflip.com/rnvpi.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "qc5vo",
+          "template": "Awkward-Moment-Sealion",
+          "template_name": "Awkward Moment Sealion",
+          "text": "WHEN YOU TELL SOMEONE A SUPER FUNNY JOKE AND THEY SAY THEY DONT GET IT",
+          "url": "https://i.imgflip.com/qc5vo.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q30",
+          "split": "test",
+          "query": "someone explaining an obvious joke and ruining it",
+          "id": "2bsw15",
+          "template": "Black-Girl-Wat",
+          "template_name": "Black Girl Wat",
+          "text": "WHEN SOMEONE MAKES A JOKE AND YOU DONT GET IT",
+          "url": "https://i.imgflip.com/2bsw15.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        }
+      ]
+    },
+    "relevant_examples": [
+      {
+        "qid": "q30",
+        "split": "test",
+        "query": "someone explaining an obvious joke and ruining it",
+        "id": "1gbc1j",
+        "template": "And-everybody-loses-their-minds",
+        "template_name": "And everybody loses their minds",
+        "text": "WHEN YOUR TRYING TO MAKE SOMEONE UNDERSTAND A FUNNY JOKE",
+        "url": "https://i.imgflip.com/1gbc1j.jpg",
+        "grade": 2,
+        "second_review": false,
+        "judgment_basis": "caption and template name; no image inspection",
+        "label_origin": "new full-corpus qualitative judgment",
+        "final_rank": 4
+      },
+      {
+        "qid": "q30",
+        "split": "test",
+        "query": "someone explaining an obvious joke and ruining it",
+        "id": "1n76lm",
+        "template": "Futurama-Fry",
+        "template_name": "Futurama Fry",
+        "text": "WHEN YOU HAVE TO EXPLAIN A JOKE TO SOMEONE | AND THEY STILL DON'T GET IT.",
+        "url": "https://i.imgflip.com/1n76lm.jpg",
+        "grade": 2,
+        "second_review": false,
+        "judgment_basis": "caption and template name; no image inspection",
+        "label_origin": "new full-corpus qualitative judgment",
+        "final_rank": 14
+      }
+    ]
+  },
+  {
+    "qid": "q26",
+    "query": "studying all night but forgetting everything during the exam",
+    "baseline_ndcg@10": 0.5012709326812511,
+    "final_ndcg@10": 0.5012709326812511,
+    "top3": {
+      "baseline": [
+        {
+          "qid": "q26",
+          "split": "test",
+          "query": "studying all night but forgetting everything during the exam",
+          "id": "2xh8dw",
+          "template": "Expanding-Brain",
+          "template_name": "Expanding Brain",
+          "text": "STUDYING WEEKS BEFORE THE EXAM | STUDYING A NIGHT BEFORE THE EXAM | STUDYING DURING THE EXAM | STUDYING AFTER THE EXAM",
+          "url": "https://i.imgflip.com/2xh8dw.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q26",
+          "split": "test",
+          "query": "studying all night but forgetting everything during the exam",
+          "id": "32ios1",
+          "template": "Expanding-Brain",
+          "template_name": "Expanding Brain",
+          "text": "NOT STUDYING FOR THE EXAM | GAMING ALL NIGHT DURING EXAM PERIOD | GOING ON A TRIP DURING EXAM PERIOD",
+          "url": "https://i.imgflip.com/32ios1.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q26",
+          "split": "test",
+          "query": "studying all night but forgetting everything during the exam",
+          "id": "3zb7x8",
+          "template": "Roll-Safe-Think-About-It",
+          "template_name": "Roll Safe Think About It",
+          "text": "SPEND ALL NIGHT STUDYING | FALL ASLEEP DURING EXAM",
+          "url": "https://i.imgflip.com/3zb7x8.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "reused from 30000-document pool"
+        }
+      ],
+      "final": [
+        {
+          "qid": "q26",
+          "split": "test",
+          "query": "studying all night but forgetting everything during the exam",
+          "id": "2xh8dw",
+          "template": "Expanding-Brain",
+          "template_name": "Expanding Brain",
+          "text": "STUDYING WEEKS BEFORE THE EXAM | STUDYING A NIGHT BEFORE THE EXAM | STUDYING DURING THE EXAM | STUDYING AFTER THE EXAM",
+          "url": "https://i.imgflip.com/2xh8dw.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q26",
+          "split": "test",
+          "query": "studying all night but forgetting everything during the exam",
+          "id": "32ios1",
+          "template": "Expanding-Brain",
+          "template_name": "Expanding Brain",
+          "text": "NOT STUDYING FOR THE EXAM | GAMING ALL NIGHT DURING EXAM PERIOD | GOING ON A TRIP DURING EXAM PERIOD",
+          "url": "https://i.imgflip.com/32ios1.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q26",
+          "split": "test",
+          "query": "studying all night but forgetting everything during the exam",
+          "id": "2odmkn",
+          "template": "Expanding-Brain",
+          "template_name": "Expanding Brain",
+          "text": "STUDYING DAYS IN ADVANCE FOR EXAM | STUDYING THE NIGHT BEFORE AN EXAM | STUDYING ON EXAM DAY | STUDYING MINUTES BEFORE THE TEACHER HANDS OUT THE EXAM",
+          "url": "https://i.imgflip.com/2odmkn.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        }
+      ]
+    },
+    "relevant_examples": [
+      {
+        "qid": "q26",
+        "split": "test",
+        "query": "studying all night but forgetting everything during the exam",
+        "id": "1ftz4v",
+        "template": "First-World-Problems",
+        "template_name": "First World Problems",
+        "text": "WHEN YOU STUDY THE NIGHT BEFORE | AND FORGET EVERYTHING",
+        "url": "https://i.imgflip.com/1ftz4v.jpg",
+        "grade": 2,
+        "second_review": false,
+        "judgment_basis": "caption and template name; no image inspection",
+        "label_origin": "new full-corpus qualitative judgment",
+        "final_rank": 26
+      },
+      {
+        "qid": "q26",
+        "split": "test",
+        "query": "studying all night but forgetting everything during the exam",
+        "id": "2apsiz",
+        "template": "Awkward-Moment-Sealion",
+        "template_name": "Awkward Moment Sealion",
+        "text": "WHEN YOU STUDY ALL NIGHT | BUT YOU DON'T KNOW WHAT TO DO ON THE TEST",
+        "url": "https://i.imgflip.com/2apsiz.jpg",
+        "grade": 2,
+        "second_review": false,
+        "judgment_basis": "caption and template name; no image inspection",
+        "label_origin": "new full-corpus qualitative judgment",
+        "final_rank": 31
+      }
+    ]
+  },
+  {
+    "qid": "q27",
+    "query": "getting excited when someone finally replies to my message",
+    "baseline_ndcg@10": 0.3970266673180044,
+    "final_ndcg@10": 0.5221401967843402,
+    "top3": {
+      "baseline": [
+        {
+          "qid": "q27",
+          "split": "test",
+          "query": "getting excited when someone finally replies to my message",
+          "id": "1vo3rd",
+          "template": "Ill-Just-Wait-Here",
+          "template_name": "I'll Just Wait Here",
+          "text": "WHEN YOU SEND A MESSAGE TO YOUR CRUSH | WHEN SHE REPLIES - \"K\"",
+          "url": "https://i.imgflip.com/1vo3rd.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q27",
+          "split": "test",
+          "query": "getting excited when someone finally replies to my message",
+          "id": "3bzmr4",
+          "template": "Grandma-Finds-The-Internet",
+          "template_name": "Grandma Finds The Internet",
+          "text": "WHEN YOUR CRUSH FINALLY REPLIES",
+          "url": "https://i.imgflip.com/3bzmr4.jpg",
+          "grade": 2,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q27",
+          "split": "test",
+          "query": "getting excited when someone finally replies to my message",
+          "id": "26fmzu",
+          "template": "Ill-Just-Wait-Here",
+          "template_name": "I'll Just Wait Here",
+          "text": "RECENTLY TEXTED MY NEW BAE ONLINE | WHEN SHE FINALLY REPLIES...",
+          "url": "https://i.imgflip.com/26fmzu.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        }
+      ],
+      "final": [
+        {
+          "qid": "q27",
+          "split": "test",
+          "query": "getting excited when someone finally replies to my message",
+          "id": "26fmzu",
+          "template": "Ill-Just-Wait-Here",
+          "template_name": "I'll Just Wait Here",
+          "text": "RECENTLY TEXTED MY NEW BAE ONLINE | WHEN SHE FINALLY REPLIES...",
+          "url": "https://i.imgflip.com/26fmzu.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q27",
+          "split": "test",
+          "query": "getting excited when someone finally replies to my message",
+          "id": "obul6",
+          "template": "Confession-Bear",
+          "template_name": "Confession Bear",
+          "text": "WAS EXCITED TO SEE I HAD A NEW SMS MESSAGE IT WAS A NOTIFICATION THAT MY PACKAGE WAS DELIVERED",
+          "url": "https://i.imgflip.com/obul6.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q27",
+          "split": "test",
+          "query": "getting excited when someone finally replies to my message",
+          "id": "1zyzu1",
+          "template": "Success-Kid",
+          "template_name": "Success Kid",
+          "text": "WHEN YOU GET AN EMAIL REPLY RIGHT AWAY | FROM SOMEONE WHO BARELY EVER REPLIES, USUALLY OVER A WEEK LATER",
+          "url": "https://i.imgflip.com/1zyzu1.jpg",
+          "grade": 2,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        }
+      ]
+    },
+    "relevant_examples": [
+      {
+        "qid": "q27",
+        "split": "test",
+        "query": "getting excited when someone finally replies to my message",
+        "id": "149a71",
+        "template": "Success-Kid",
+        "template_name": "Success Kid",
+        "text": "WHEN YOU NOTICE YOU HAVE A NOTIFICATION | ABOUT SOMEONE COMMENTING ON YOUR MEME",
+        "url": "https://i.imgflip.com/149a71.jpg",
+        "grade": 2,
+        "second_review": false,
+        "judgment_basis": "caption and template name; no image inspection",
+        "label_origin": "new full-corpus qualitative judgment",
+        "final_rank": 24
+      },
+      {
+        "qid": "q27",
+        "split": "test",
+        "query": "getting excited when someone finally replies to my message",
+        "id": "1hw5rm",
+        "template": "Success-Kid",
+        "template_name": "Success Kid",
+        "text": "WHEN A THE YOUTUBER | REPLIES TO YOUR COMMENT",
+        "url": "https://i.imgflip.com/1hw5rm.jpg",
+        "grade": 2,
+        "judgment_basis": "caption and template name; no image inspection",
+        "second_review": false,
+        "label_origin": "previously judged pair retained outside the new top10 pool",
+        "final_rank": 42
+      }
+    ]
+  },
+  {
+    "qid": "q22",
+    "query": "my parents asking me to fix their computer",
+    "baseline_ndcg@10": 0.27454788926472085,
+    "final_ndcg@10": 0.5517854393872873,
+    "top3": {
+      "baseline": [
+        {
+          "qid": "q22",
+          "split": "test",
+          "query": "my parents asking me to fix their computer",
+          "id": "1llhhc",
+          "template": "Grumpy-Cat",
+          "template_name": "Grumpy Cat",
+          "text": "SONEONE TOLD ME TO FIX MY HAIR | I TOLD THEM TO FIX THEIR BRAIN",
+          "url": "https://i.imgflip.com/1llhhc.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q22",
+          "split": "test",
+          "query": "my parents asking me to fix their computer",
+          "id": "s525z",
+          "template": "Success-Kid",
+          "template_name": "Success Kid",
+          "text": "SOMEONE HAS A PROBLEM WITH THEIR COMPUTER *SUCCESSFULLY FIX IT*",
+          "url": "https://i.imgflip.com/s525z.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q22",
+          "split": "test",
+          "query": "my parents asking me to fix their computer",
+          "id": "375g1j",
+          "template": "Running-Away-Balloon",
+          "template_name": "Running Away Balloon",
+          "text": "MY HOMEWORK ON MY COMPUTER | ME | MY HOMEWORK ON MY COMPUTER | MY PARENTS WHO THINK IM PLAYING GAMES | ME",
+          "url": "https://i.imgflip.com/375g1j.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        }
+      ],
+      "final": [
+        {
+          "qid": "q22",
+          "split": "test",
+          "query": "my parents asking me to fix their computer",
+          "id": "s525z",
+          "template": "Success-Kid",
+          "template_name": "Success Kid",
+          "text": "SOMEONE HAS A PROBLEM WITH THEIR COMPUTER *SUCCESSFULLY FIX IT*",
+          "url": "https://i.imgflip.com/s525z.jpg",
+          "grade": 1,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q22",
+          "split": "test",
+          "query": "my parents asking me to fix their computer",
+          "id": "35dw9n",
+          "template": "Dont-You-Squidward",
+          "template_name": "Don't You Squidward",
+          "text": "MY PARENTS ARE GONE... TIME FOR COMPUTER!!",
+          "url": "https://i.imgflip.com/35dw9n.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        },
+        {
+          "qid": "q22",
+          "split": "test",
+          "query": "my parents asking me to fix their computer",
+          "id": "khz82",
+          "template": "Bad-Luck-Brian",
+          "template_name": "Bad Luck Brian",
+          "text": "PARENTS FINALLY GET HIM A COMPUTER ONLY HAS INTERNET EXPLORER AND WINDOWS ME",
+          "url": "https://i.imgflip.com/khz82.jpg",
+          "grade": 0,
+          "second_review": false,
+          "judgment_basis": "caption and template name; no image inspection",
+          "label_origin": "new full-corpus qualitative judgment"
+        }
+      ]
+    },
+    "relevant_examples": [
+      {
+        "qid": "q22",
+        "split": "test",
+        "query": "my parents asking me to fix their computer",
+        "id": "1zxidb",
+        "template": "Captain-Picard-Facepalm",
+        "template_name": "Captain Picard Facepalm",
+        "text": "SOMETIMES MY HANDYMAN WEBSITE CRASHES | SO I CAN'T HIRE SOMEONE TO FIX MY COMPUTER",
+        "url": "https://i.imgflip.com/1zxidb.jpg",
+        "grade": 1,
+        "second_review": false,
+        "judgment_basis": "caption and template name; no image inspection",
+        "label_origin": "new full-corpus qualitative judgment",
+        "final_rank": 31
+      },
+      {
+        "qid": "q22",
+        "split": "test",
+        "query": "my parents asking me to fix their computer",
+        "id": "22j3po",
+        "template": "Bad-Luck-Brian",
+        "template_name": "Bad Luck Brian",
+        "text": "WHEN YOU | FIX THE COMPUTER",
+        "url": "https://i.imgflip.com/22j3po.jpg",
+        "grade": 1,
+        "second_review": false,
+        "judgment_basis": "caption and template name; no image inspection",
+        "label_origin": "new full-corpus qualitative judgment",
+        "final_rank": 5
+      }
+    ]
+  }
+]

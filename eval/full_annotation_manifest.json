@@ -1,0 +1,22 @@
+{
+  "pool_sha256": "721c9e0b1c8b52f4c3bd22c93ac9d83033e756b7671659e3af3d8a3273edaefb",
+  "full_corpus_pool_pairs": 1056,
+  "previous_pool_pairs": 983,
+  "overlap_pairs": 58,
+  "new_pairs_judged": 998,
+  "total_judged_pairs": 1981,
+  "queries": 40,
+  "grades": {
+    "2": 436,
+    "0": 897,
+    "1": 648
+  },
+  "independent_second_judges": 0,
+  "basis": "qualitative reading of every shuffled new query-caption-template pair; all previous judgments retained",
+  "limitations": [
+    "no independent second annotator",
+    "query author and judge are the same person",
+    "no image inspection",
+    "incomplete pool outside judged pairs"
+  ]
+}

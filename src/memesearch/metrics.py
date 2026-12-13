@@ -45,13 +45,36 @@ def ndcg_at_k(ranked: Sequence[str], rel: Mapping[str, int], k: int) -> float:
     return dcg / idcg if idcg else 0.0
 
 
+def average_precision(ranked, rel):
+    relevant = {d for d, grade in rel.items() if grade > 0}
+    hits = 0
+    total = 0.0
+    for rank, doc in enumerate(ranked, 1):
+        if doc in relevant:
+            hits += 1
+            total += hits / rank
+    return total / len(relevant) if relevant else 0.0
+
+
+def paired_randomization(first, second, seed=20260605, permutations=10000):
+    differences = np.asarray(second) - np.asarray(first)
+    rng = np.random.default_rng(seed)
+    signs = rng.choice([-1, 1], size=(permutations, len(differences)))
+    observed = abs(differences.mean())
+    shuffled = abs((signs * differences).mean(axis=1))
+    return {"delta": float(differences.mean()),
+            "p_value": float((1 + (shuffled >= observed - 1e-12).sum()) / (permutations + 1)),
+            "permutations": permutations, "seed": seed, "alternative": "two-sided"}
+
+
 def evaluate(run: Run, qrels: Qrels, ks: Iterable[int] = DEFAULT_KS, per_query: bool = False):
     """Mean metrics over all queries in qrels. Queries missing from the run score 0."""
     ks = tuple(ks)
     rows = {}
     for qid, rel in qrels.items():
         ranked = list(run.get(qid, ()))
-        row = {}
+        row = {"map": average_precision(ranked, rel),
+               "mrr": mrr_at_k(ranked, rel, len(ranked))}
         for k in ks:
             row[f"recall@{k}"] = recall_at_k(ranked, rel, k)
             row[f"mrr@{k}"] = mrr_at_k(ranked, rel, k)

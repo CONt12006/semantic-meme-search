@@ -1,0 +1,18 @@
+{
+  "pool_sha256": "acf07c28a66ad675d1dc272a11b9f3ecebb6859fbf9570f8685baeacb57b2461",
+  "pairs": 983,
+  "queries": 40,
+  "method": "qualitative reading of every shuffled query-caption-template pair; no source-id or score-based rules",
+  "independent_second_judges": 0,
+  "limitations": [
+    "no independent second annotator",
+    "query author and judge are the same person",
+    "no image inspection",
+    "incomplete pooled judgments"
+  ],
+  "grades": {
+    "0": 584,
+    "2": 120,
+    "1": 279
+  }
+}

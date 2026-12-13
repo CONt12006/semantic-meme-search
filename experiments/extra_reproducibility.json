@@ -1,0 +1,33 @@
+{
+  "tests": 19,
+  "environment_tests": "local Mac and reference V100 container both passed",
+  "reproduction_files_equal": {
+    "variants.json.gz": true,
+    "fusion_features.json.gz": true,
+    "dev_pool.jsonl": true,
+    "test_pool.jsonl": true,
+    "dev_grid.json": true,
+    "selection.json": true,
+    "metrics.json": true,
+    "per_query.json": true,
+    "strict_metrics.json": true,
+    "query_types.json": true,
+    "uncertainty.json": true,
+    "qrels.tsv": true,
+    "evaluation.json": true,
+    "table.md": true
+  },
+  "cross_scores_bitwise_equal": true,
+  "previous_labels_retained": true,
+  "dev_pool_all_configurations_top10_judged": true,
+  "selected_fusion_identical_to_dense": true,
+  "all_reported_top10_judged": true,
+  "code_sha256": {
+    "scripts/prepare_extra.py": "47383486f6c6e0bed0eb6f3f325fa3b7ae66d7a6e68207821ca9fb3f794db8f3",
+    "scripts/evaluate_extra.py": "0210f196b674db38c8ac3d8bb4a97f1ab4eb8e42781035f706ed3419618d6a70",
+    "scripts/reproduce_extra.py": "0d4090f9789cb4b579c89e6c61baca0e236d2049c708afd1767db746d1d4341f",
+    "src/memesearch/extra.py": "b4a1d198a357ddf3e8bdb20281f59fc564d61cbc73daaf0a93e58bc2bff810f5",
+    "configs/extra.json": "ad3c3e3735865ac0a2e38b74c8df7a7667803a09c29efb5dea1cfa1ee1812e17"
+  },
+  "reference_manifest_sha256": "ee05125cd2d044d74001cb226512d1d02e5f67b7e1ad52a75a71bf9c8189b0a8"
+}

@@ -1,0 +1,105 @@
+{
+  "config": {
+    "seed": 20260605,
+    "corpus_size": 30000,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "max_seq_length": 256,
+    "batch_size": 128,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "rrf_c": 60,
+    "fusion_depth": 1000,
+    "nlist": 128,
+    "nprobe_grid": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "permutations": 10000,
+    "alpha": 0.05,
+    "source_revision": "71ee775cfd5de410401c4e13d0e8f144c458511e",
+    "selected_nprobe": 128,
+    "nprobe_selection": "smallest nprobe with dev ANN recall@10 >= 0.95; no relevance labels used"
+  },
+  "corpus": {
+    "source": "https://github.com/schesa/ImgFlip575K_Dataset",
+    "source_revision": "71ee775cfd5de410401c4e13d0e8f144c458511e",
+    "seed": 20260605,
+    "eligible": 549681,
+    "documents": 30000,
+    "templates": 99,
+    "sha256": "b7f8262f0732ae8b58d9c66889c3947ddada153f23e38d0d8679da3f189dd4fb",
+    "selection": "uniform without replacement after ASCII/3-60 word filter and template+text/id deduplication",
+    "images": "URLs retained; availability not checked; no image features used"
+  },
+  "queries_sha256": "df5fa23742fa89166201602fc2ce40f4cc01eda022c570be8dedbe3ebfbed69d",
+  "config_file_sha256": "5ff0571f03e5e646c255e1255639145ece00823289df22aa7a1418cfda7e7644",
+  "hardware": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "cpu": "arm",
+    "logical_cores": 12,
+    "device": "cpu",
+    "gpu": null
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "scikit-learn": "1.10.0",
+    "torch": "2.15.0",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.27.0"
+  },
+  "build": {
+    "query_encoding_seconds": 0.0,
+    "query_embeddings_cached": true,
+    "query_encoding_latency": {
+      "p50_ms": 2.945562999229878,
+      "p95_ms": 3.335277095902711,
+      "p99_ms": 3.4012332413112745,
+      "mean_ms": 2.9805344238411635,
+      "qps": 335.51030043506427
+    },
+    "caption": {
+      "encoding_seconds": 0.0,
+      "embeddings_cached": true,
+      "bm25_seconds": 0.16844712500460446,
+      "ivf_seconds": 0.20752924995031208,
+      "bm25_array_bytes": 2849536,
+      "exact_bytes": 46080000,
+      "ivf_bytes": 46396608,
+      "dimension": 384
+    },
+    "template": {
+      "encoding_seconds": 0.0,
+      "embeddings_cached": true,
+      "bm25_seconds": 0.20938179199583828,
+      "ivf_seconds": 0.17312383401440457,
+      "bm25_array_bytes": 3450480,
+      "exact_bytes": 46080000,
+      "ivf_bytes": 46396608,
+      "dimension": 384
+    }
+  },
+  "embedding_cache": "56bac2470e8df8f4",
+  "evaluation": "AP over complete returned rankings; unjudged treated as 0; positive=grade>0; hybrid RRF only on top1000, unreturned positives contribute 0",
+  "status": "evaluated with pooled qrels; see eval/annotation.md for provenance",
+  "qrels_sha256": "342cf2bc6a0802af3dcca36bc74b72f78d3ddc63a09626a5d7a99b02283a43b7",
+  "code_sha256": {
+    "src/memesearch/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/memesearch/metrics.py": "11c81ed9e6b5df0b4f3cf74343e4ea328bdb9d847491784f9a5ccbc8a8c228a2",
+    "src/memesearch/retrieval.py": "a2c0e01a581591aa11a2bc4b554d0f2d7dfe6926084c3255ff52bd2eeab77c7f",
+    "scripts/analyze_results.py": "093711bfd4813a7f049bf679de24e7d4e6e0694f8f49e52218d8673a3ca754a4",
+    "scripts/build_corpus.py": "fb3b6f726dc910a719c8709984d7f421e3340bef7ddb3912b517dc4a0700f918",
+    "scripts/demo.py": "f32137d6f6da211481200fe06a9c584412bb56719268f23198ed57d8663b8770",
+    "scripts/download_memes.py": "ff47105b4e1180143017eade030e012511e4c679660871125f4dea77fc23f142",
+    "scripts/make_val_sample.py": "e6afdf5a56baa0ae8ef337fa4d7cccd080e48383032771fe36b38308d9507eac",
+    "scripts/prepare_data.py": "3f73e764c2efa2cd4e6e7cf39071d6042a4c7f43c8effc986cdcb3fbf7410fd2",
+    "scripts/reproduce.py": "9c5e5d79dd09bba7f9a478340f78b17c4270c15f1d6ebd96fb577c3f203a268c",
+    "scripts/run_search.py": "c31cfd0670fb9b0b48c525abb9db7a3307b569538c465d23d06b5bdae54d76de"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "tests": 15,
+  "cluster_tests_seconds": 6.73,
+  "local_tests_passed": true,
+  "cluster_tests_passed": true,
+  "retrieval_core_hashes_match": [
+    "src/memesearch/ivf.py",
+    "src/memesearch/retrieval.py",
+    "src/memesearch/metrics.py",
+    "scripts/run_full.py"
+  ],
+  "evaluation_code_hashes_match": true,
+  "all_current_pool_pairs_judged": true,
+  "corpus_documents": 575948,
+  "queries": 40,
+  "judged_pairs": 1981
+}

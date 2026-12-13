@@ -1,0 +1,71 @@
+{
+  "config": {
+    "seed": 20260605,
+    "primary_metric": "ndcg@10",
+    "alpha_grid": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      1.0
+    ],
+    "rrf_c_grid": [
+      0,
+      10,
+      60,
+      100
+    ],
+    "rerank_depth_grid": [
+      20,
+      50,
+      100
+    ],
+    "cross_encoder": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "cross_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+    "cross_max_length": 256,
+    "cross_batch_size": 64,
+    "cross_precision": "float32",
+    "ranking_depth": 1000,
+    "bootstrap_repeats": 10000,
+    "permutations": 10000,
+    "latency_repeats": 3,
+    "tie_break": "higher dense weight; c closest to 60; lower rerank depth",
+    "selection_split": "dev",
+    "test_status": "previously used benchmark; this extension is exploratory, not a new untouched test",
+    "annotation": "expand dev pool over all configurations before selection; expand test only for frozen selections; retain all earlier judgments"
+  },
+  "config_sha256": "ad3c3e3735865ac0a2e38b74c8df7a7667803a09c29efb5dea1cfa1ee1812e17",
+  "base_runs_sha256": "b4d607e5748540132ee5b13f7300973c7d418e64557e9b27d26e99a9098ce2db",
+  "corpus": {
+    "source": "https://github.com/schesa/ImgFlip575K_Dataset",
+    "source_revision": "71ee775cfd5de410401c4e13d0e8f144c458511e",
+    "raw_documents": 575948,
+    "seed": 20260605,
+    "eligible": 575948,
+    "documents": 575948,
+    "templates": 99,
+    "sha256": "ab04668bfe92f7b70654c31ac74c7eb6b04e01df2335cea4a363010af2e6fb5b",
+    "selection": "all original records; NFKC and whitespace cleanup only; no length/ASCII filtering or deduplication",
+    "images": "URLs retained; availability not checked; no image features used"
+  },
+  "queries_sha256": "df5fa23742fa89166201602fc2ce40f4cc01eda022c570be8dedbe3ebfbed69d",
+  "prior_labels_sha256": "bdca09adf9b17f8e9292ac9b34046783fd514e1d9bbf62b5664342c1e28c6196",
+  "hardware": {
+    "platform": "Linux-6.12.107+deb13-amd64-x86_64-with-glibc2.36",
+    "device": "cuda",
+    "gpu": "Tesla V100-PCIE-32GB"
+  },
+  "packages": {
+    "torch": "2.6.0",
+    "numpy": "2.5.3",
+    "transformers": "4.48.3"
+  },
+  "code_sha256": {
+    "scripts/prepare_extra.py": "7589b3c6f24a48703ec035c12447fdd8869758c3414d2cdd714dee092df32342",
+    "src/memesearch/extra.py": "a83e6c29a962faea5aa84efb01fa61ea7c6724f42107ee5fa6e4adb8a8afaa8e"
+  },
+  "status": "scores generated; dev pool annotation required before dev selection; test has not been evaluated",
+  "test_ranking_cache": "all rankings cached to avoid repeated GPU work; no test judgments used for selection"
+}

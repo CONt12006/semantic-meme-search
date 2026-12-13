@@ -1,0 +1,19 @@
+[
+  {
+    "nlist": 1024,
+    "nprobe": 384,
+    "ann_recall@10": 0.95,
+    "mean_scanned_vectors": 257302.45,
+    "mean_vector_scores": 258326.45,
+    "index_bytes": 888540984,
+    "exact_bytes": 884656128,
+    "exact_mean_ms": 50.052027073688805,
+    "speedup_vs_exact": 1.1772296075049415,
+    "p50_ms": 43.193652061745524,
+    "p95_ms": 48.51320337038487,
+    "p99_ms": 51.06477637309582,
+    "mean_ms": 42.5167926074937,
+    "qps": 23.52011849134046,
+    "build_or_load_seconds": 0.0011176560074090958
+  }
+]

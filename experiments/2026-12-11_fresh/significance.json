@@ -1,0 +1,9 @@
+{
+  "delta": 0.16397382301966076,
+  "p_value": 9.999000099990002e-05,
+  "permutations": 10000,
+  "seed": 20260605,
+  "alternative": "two-sided",
+  "alpha": 0.05,
+  "metric": "ndcg@10"
+}
