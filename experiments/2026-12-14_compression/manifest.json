@@ -1,0 +1,163 @@
+{
+  "study": {
+    "base_config": "configs/full.json",
+    "qrels": "experiments/2026-12-11_extra/qrels.tsv",
+    "pca_dims": [
+      256,
+      128,
+      64
+    ],
+    "pca_train_size": 100000,
+    "int8_on": [
+      "full",
+      "pca128",
+      "pca64"
+    ],
+    "encoder_quantization": "torch.quantization.quantize_dynamic on nn.Linear, qint8",
+    "threads": 4,
+    "latency_repeats": 3,
+    "selection_rule": "on dev only: smallest index among vector variants with ANN recall@10 vs fp32 >= 0.90 and nDCG@10 drop <= 0.01",
+    "min_recall@10": 0.9,
+    "max_ndcg_drop": 0.01
+  },
+  "config": {
+    "seed": 20260605,
+    "corpus_size": null,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "max_seq_length": 256,
+    "batch_size": 128,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "rrf_c": 60,
+    "fusion_depth": 1000,
+    "nprobe_grid": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      96,
+      128,
+      192,
+      256,
+      384,
+      512
+    ],
+    "permutations": 10000,
+    "alpha": 0.05,
+    "source_revision": "71ee775cfd5de410401c4e13d0e8f144c458511e",
+    "nlist_grid": [
+      128,
+      512,
+      1024
+    ],
+    "benchmark_repeats": 5,
+    "train_size": 100000,
+    "ranking_depth": 1000,
+    "selected_nlist": 1024,
+    "selected_nprobe": 384
+  },
+  "corpus": {
+    "source": "https://github.com/schesa/ImgFlip575K_Dataset",
+    "source_revision": "71ee775cfd5de410401c4e13d0e8f144c458511e",
+    "raw_documents": 575948,
+    "seed": 20260605,
+    "eligible": 575948,
+    "documents": 575948,
+    "templates": 99,
+    "sha256": "ab04668bfe92f7b70654c31ac74c7eb6b04e01df2335cea4a363010af2e6fb5b",
+    "selection": "all original records; NFKC and whitespace cleanup only; no length/ASCII filtering or deduplication",
+    "images": "URLs retained; availability not checked; no image features used"
+  },
+  "embedding_cache": "16bb8ece1230eaf9",
+  "queries_sha256": "df5fa23742fa89166201602fc2ce40f4cc01eda022c570be8dedbe3ebfbed69d",
+  "qrels_sha256": "f22b302f049c163a9766641f64b69047ca66af459df994dc964591eb4eddae56",
+  "config_file_sha256": "65daa8d142bc9fdb6473934db898b3c090b437010a119ed1691841a9e4230a1c",
+  "build": {
+    "fp32": {
+      "seconds": 0.0,
+      "dim": 384
+    },
+    "fp16": {
+      "seconds": 1.0498423489989364,
+      "dim": 384
+    },
+    "int8": {
+      "seconds": 1.8176634070005093,
+      "dim": 384
+    },
+    "pca256": {
+      "seconds": 2.560381369001334,
+      "dim": 256,
+      "explained_variance_ratio": 0.9682901130804994
+    },
+    "pca128": {
+      "seconds": 1.3872642500009533,
+      "dim": 128,
+      "explained_variance_ratio": 0.809719394729567
+    },
+    "pca128_int8": {
+      "seconds": 1.6899953730007837,
+      "dim": 128,
+      "explained_variance_ratio": 0.809719394729567
+    },
+    "pca64": {
+      "seconds": 1.3582064860001992,
+      "dim": 64,
+      "explained_variance_ratio": 0.6238642528744636
+    },
+    "pca64_int8": {
+      "seconds": 1.4828720799996518,
+      "dim": 64,
+      "explained_variance_ratio": 0.6238642528744636
+    },
+    "ivf": {
+      "seconds": 14.38023455000075,
+      "ivf": true,
+      "nlist": 1024,
+      "nprobe": 384,
+      "dim": 384
+    },
+    "ivf_int8": {
+      "seconds": 2.6126636110002437,
+      "ivf": true,
+      "nlist": 1024,
+      "nprobe": 384,
+      "dim": 384
+    }
+  },
+  "index_bytes": {
+    "fp32": 884656128,
+    "fp16": 442328064,
+    "int8": 221165568,
+    "pca256": 590165504,
+    "pca128": 295083520,
+    "pca128_int8": 73920000,
+    "pca64": 147542528,
+    "pca64_int8": 36960768,
+    "ivf": 888540984,
+    "ivf_int8": 225050424,
+    "encoder_int8": 884656128,
+    "int8+encoder_int8": 221165568
+  },
+  "hardware": {
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "logical_cores": 12,
+    "device": "cpu"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cpu",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.27.1"
+  },
+  "evaluation": "dense-only rankings top1000; graded pooled judgments from the extra study; unjudged treated as 0",
+  "code_sha256": {
+    "src/memesearch/compress.py": "ad5ab054786e4f23e6340a42cddf1f7922fd8932d1bc8a63ea70c6de8eb72366",
+    "scripts/run_compression.py": "bccb8775faa45188411799616989d4e5ae92143957059daedcdcd487b63f60e8"
+  }
+}

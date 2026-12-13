@@ -1,0 +1,79 @@
+{
+  "fp16": {
+    "delta": 0.0,
+    "p_value": 1.0,
+    "permutations": 10000,
+    "seed": 20260605,
+    "alternative": "two-sided"
+  },
+  "int8": {
+    "delta": -0.0016358006526729306,
+    "p_value": 0.8737126287371263,
+    "permutations": 10000,
+    "seed": 20260605,
+    "alternative": "two-sided"
+  },
+  "pca256": {
+    "delta": -0.057057605356081606,
+    "p_value": 0.00029997000299970003,
+    "permutations": 10000,
+    "seed": 20260605,
+    "alternative": "two-sided"
+  },
+  "pca128": {
+    "delta": -0.17066011333415781,
+    "p_value": 9.999000099990002e-05,
+    "permutations": 10000,
+    "seed": 20260605,
+    "alternative": "two-sided"
+  },
+  "pca128_int8": {
+    "delta": -0.17368686846613482,
+    "p_value": 9.999000099990002e-05,
+    "permutations": 10000,
+    "seed": 20260605,
+    "alternative": "two-sided"
+  },
+  "pca64": {
+    "delta": -0.37155441064531314,
+    "p_value": 9.999000099990002e-05,
+    "permutations": 10000,
+    "seed": 20260605,
+    "alternative": "two-sided"
+  },
+  "pca64_int8": {
+    "delta": -0.3725448124388129,
+    "p_value": 9.999000099990002e-05,
+    "permutations": 10000,
+    "seed": 20260605,
+    "alternative": "two-sided"
+  },
+  "ivf": {
+    "delta": -0.03542254460256585,
+    "p_value": 0.0334966503349665,
+    "permutations": 10000,
+    "seed": 20260605,
+    "alternative": "two-sided"
+  },
+  "ivf_int8": {
+    "delta": -0.039884340606959987,
+    "p_value": 0.014098590140985901,
+    "permutations": 10000,
+    "seed": 20260605,
+    "alternative": "two-sided"
+  },
+  "encoder_int8": {
+    "delta": -0.028156900718855626,
+    "p_value": 0.285971402859714,
+    "permutations": 10000,
+    "seed": 20260605,
+    "alternative": "two-sided"
+  },
+  "int8+encoder_int8": {
+    "delta": -0.02804850774157284,
+    "p_value": 0.2833716628337166,
+    "permutations": 10000,
+    "seed": 20260605,
+    "alternative": "two-sided"
+  }
+}

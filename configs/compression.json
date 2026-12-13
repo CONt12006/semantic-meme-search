@@ -1,0 +1,13 @@
+{
+  "base_config": "configs/full.json",
+  "qrels": "experiments/2026-12-11_extra/qrels.tsv",
+  "pca_dims": [256, 128, 64],
+  "pca_train_size": 100000,
+  "int8_on": ["full", "pca128", "pca64"],
+  "encoder_quantization": "torch.quantization.quantize_dynamic on nn.Linear, qint8",
+  "threads": 4,
+  "latency_repeats": 3,
+  "selection_rule": "on dev only: smallest index among vector variants with ANN recall@10 vs fp32 >= 0.90 and nDCG@10 drop <= 0.01",
+  "min_recall@10": 0.9,
+  "max_ndcg_drop": 0.01
+}
