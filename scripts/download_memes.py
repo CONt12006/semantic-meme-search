@@ -15,8 +15,8 @@ stopped and started again at any time.
 
 Example:
     python scripts/download_memes.py \
-        --dataset /media/cont1/FLASH128/semantic-meme-search/ImgFlip575K_Dataset \
-        --out /media/cont1/FLASH128/semantic-meme-search/data
+        --dataset ../ImgFlip575K_Dataset \
+        --out /path/to/drive/semantic-meme-search/data
 """
 
 from __future__ import annotations

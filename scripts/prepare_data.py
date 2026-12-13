@@ -15,7 +15,7 @@ Outputs (next to the input metadata):
     cleaning_report.json    how many rows each step removed
 
 Example:
-    python scripts/prepare_data.py --data /media/cont1/FLASH128/semantic-meme-search/data
+    python scripts/prepare_data.py
 """
 
 from __future__ import annotations
@@ -29,6 +29,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from memesearch.paths import data_dir
+
 QUOTES = str.maketrans({"‘": "'", "’": "'", "‚": "'", "‛": "'", "“": '"', "”": '"', "„": '"', "‟": '"'})
 SPACES = re.compile(r"\s+")
 
@@ -40,10 +42,11 @@ def clean_box(s: str) -> str:
 
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--data", type=Path, required=True, help="folder with metadata.jsonl from download_memes.py")
+    p.add_argument("--data", type=Path, default=None, help="data folder (default: auto-detect, see memesearch.paths)")
     p.add_argument("--check-images", action="store_true",
                    help="also stat every image file and drop rows whose file is missing (slow on a flash drive)")
     args = p.parse_args()
+    args.data = args.data or data_dir()
     data = args.data
     report: dict[str, int] = {}
 

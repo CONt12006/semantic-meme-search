@@ -12,7 +12,7 @@ stratified by template as well.
 Output: eval/memes_sample.jsonl (committed to git, small).
 
 Example:
-    python scripts/make_val_sample.py --data /media/cont1/FLASH128/semantic-meme-search/data
+    python scripts/make_val_sample.py
 """
 
 from __future__ import annotations
@@ -23,6 +23,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from memesearch.paths import data_dir
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -32,13 +34,14 @@ def norm(s: pd.Series) -> pd.Series:
 
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--data", type=Path, required=True, help="folder with memes.parquet")
+    p.add_argument("--data", type=Path, default=None, help="data folder (default: auto-detect, see memesearch.paths)")
     p.add_argument("--n", type=int, default=2000, help="total memes in the sample")
     p.add_argument("--min-per-template", type=int, default=3)
     p.add_argument("--test-share", type=float, default=0.5)
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--out", type=Path, default=ROOT / "eval" / "memes_sample.jsonl")
     args = p.parse_args()
+    args.data = args.data or data_dir()
 
     df = pd.read_parquet(args.data / "memes.parquet")
     full_counts = df["template"].value_counts()

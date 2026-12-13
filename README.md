@@ -2,13 +2,61 @@
 
 Семантический поиск мемов на основе векторного поиска.
 
+## Установка
+
+Нужен Python 3.10+ и git.
+
+**Linux / macOS**
+
+```bash
+git clone https://github.com/CONt12006/semantic-meme-search.git
+cd semantic-meme-search
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e .
+```
+
+**Windows (PowerShell)**
+
+```powershell
+git clone https://github.com/CONt12006/semantic-meme-search.git
+cd semantic-meme-search
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+pip install -e .
+```
+
+### Где данные
+
+Картинки (~34 ГБ) в git не хранятся. Папка с данными ищется автоматически:
+
+1. переменная окружения `MEMES_DATA`;
+2. `semantic-meme-search/data` на внешнем диске с меткой `FLASH128` (Linux `/media/<user>/`, `/run/media/<user>/`, macOS `/Volumes/`, Windows `D:`–`Z:`);
+3. `data/` в репозитории.
+
+Если данные лежат в другом месте:
+
+```bash
+export MEMES_DATA=/path/to/semantic-meme-search/data          # Linux / macOS
+$env:MEMES_DATA = "E:\semantic-meme-search\data"             # Windows PowerShell
+```
+
+### Проверка
+
+```bash
+python scripts/check_setup.py
+```
+
+Проверяет пакеты, находит данные, читает `memes.parquet`, открывает случайные картинки и запускает тесты.
+
 ## Данные
 
 Датасет [ImgFlip575K](https://github.com/schesa/ImgFlip575K_Dataset): 575 948 мемов, 99 шаблонов.
 
 ```bash
 git clone --depth 1 https://github.com/schesa/ImgFlip575K_Dataset.git
-pip install -r requirements.txt
 python scripts/download_memes.py --dataset ImgFlip575K_Dataset --out data
 ```
 
@@ -24,7 +72,7 @@ python scripts/download_memes.py --dataset ImgFlip575K_Dataset --out data
 ## Очистка данных
 
 ```bash
-python scripts/prepare_data.py --data data
+python scripts/prepare_data.py
 ```
 
 - убирает 5 103 мема, чьи картинки удалены с imgflip;
@@ -38,7 +86,7 @@ python scripts/prepare_data.py --data data
 [`notebooks/01_eda.ipynb`](notebooks/01_eda.ipynb): распределение по шаблонам, длина подписей, популярность, динамика шаблонов во времени, картинки, обоснование стратифицированной выборки для валидации. Графики сохраняются в `reports/figures/`.
 
 ```bash
-MEMES_DATA=/path/to/data jupyter lab notebooks/01_eda.ipynb
+jupyter lab notebooks/01_eda.ipynb
 ```
 
 ## Валидационный набор
@@ -46,7 +94,7 @@ MEMES_DATA=/path/to/data jupyter lab notebooks/01_eda.ipynb
 1. Стратифицированная по шаблонам выборка из 2010 мемов (dev 1006, test 1004):
 
    ```bash
-   python scripts/make_val_sample.py --data data
+   python scripts/make_val_sample.py
    ```
 
    Берутся только мемы с английской подписью длиной 3–60 слов. Результат: `eval/memes_sample.jsonl`.
@@ -54,6 +102,5 @@ MEMES_DATA=/path/to/data jupyter lab notebooks/01_eda.ipynb
 2. Метрики: `src/memesearch/metrics.py` — Recall@k, MRR@k, nDCG@k (в среднем и по типам запросов), задержка p50/p95/p99 и QPS.
 
 ```bash
-pip install -e .
 pytest
 ```
