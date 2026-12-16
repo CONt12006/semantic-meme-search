@@ -87,7 +87,8 @@ class Engine:
         depth = self.config['fusion_depth']
         if mode == 'bm25' or mode == 'hybrid':
             self.bm25_ready.wait()
-            sparse = select_topk(self.bm25.score(query), depth)[0]
+            sparse, values = select_topk(self.bm25.score(query), depth)
+            sparse = sparse[values > 0]  # no query term in the vocabulary: BM25 finds nothing
         if mode == 'dense' or mode == 'hybrid':
             vector = self.model.encode(query, normalize_embeddings=True)
             dense = select_topk(self.dense_scores(vector), depth)[0]

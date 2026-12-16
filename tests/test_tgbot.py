@@ -2,7 +2,7 @@ import json
 import threading
 
 from memesearch.engine import unique
-from memesearch.tgbot import Bot, caption, proxy_settings, read_setting, read_token
+from memesearch.tgbot import NOT_ENGLISH, Bot, caption, is_cyrillic, proxy_settings, read_setting, read_token
 
 DOCS = [{'id': f'm{i}', 'template': 'Success-Kid', 'template_name': 'Success Kid',
          'text': f'CAPTION {i}', 'url': f'https://i.imgflip.com/m{i}.jpg'} for i in range(12)]
@@ -129,3 +129,11 @@ def test_proxy_is_passed_to_every_call(tmp_path, monkeypatch):
     assert read_setting('TG_PROXY', tmp_path) == 'socks5h://127.0.0.1:1080'
     (tmp_path / '.env').write_text('TG_PROXY=\n')
     assert read_setting('TG_PROXY', tmp_path) is None
+
+
+def test_russian_query_gets_hint_instead_of_noise():
+    tg, engine = FakeTelegram(), FakeEngine()
+    bot = Bot(engine, 'T', session=tg, log=lambda *a: None)
+    bot.handle(message('понедельник утро'))
+    assert engine.queries == [] and tg.sent('sendMessage')[-1]['text'] == NOT_ENGLISH
+    assert is_cyrillic('кот') and not is_cyrillic('Y U NO ок') and not is_cyrillic('123')

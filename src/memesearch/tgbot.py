@@ -14,17 +14,25 @@ from memesearch.engine import MODES
 
 PER_PAGE = 4
 MODE_INFO = {
-    'dense': 'MiniLM, exact vector search: best nDCG@10 in our tests',
-    'bm25': 'BM25 over caption and template name: the keyword baseline',
-    'hybrid': 'BM25 + MiniLM fused with RRF',
+    'dense': 'нейросеть MiniLM и точный поиск по векторам: лучший nDCG@10 в наших тестах',
+    'bm25': 'BM25 по подписи и названию шаблона: поиск по словам, базовый метод',
+    'hybrid': 'BM25 + MiniLM, объединённые через RRF',
 }
-HELP = ('Send a situation, a few words or a template name in English and I will find memes.\n\n'
-        'Examples:\n'
+HELP = ('Привет! Опиши ситуацию, напиши пару слов или название шаблона, и я найду мемы.\n'
+        'Мемы в базе на английском, поэтому и запрос пиши по-английски.\n\n'
+        'Например:\n'
         '• when the code works on the first try\n'
         '• pretending to understand the lecture\n'
         '• one does not simply skip breakfast\n\n'
-        '/mode — switch between dense, bm25 and hybrid search\n'
-        'Corpus: 575,948 memes from ImgFlip575K, 99 templates.')
+        '/mode — переключить поиск: dense, bm25 или hybrid\n'
+        'База: 575 948 мемов из ImgFlip575K, 99 шаблонов.')
+NOT_ENGLISH = ('Пока я понимаю только английские запросы: и модель, и мемы в базе англоязычные.\n'
+               'Попробуй так же по-английски, например: monday morning at work')
+
+
+def is_cyrillic(text):
+    letters = [ch for ch in text if ch.isalpha()]
+    return bool(letters) and sum('\u0400' <= ch <= '\u04ff' for ch in letters) / len(letters) > 0.5
 
 
 def read_setting(name, root=Path('.')):
@@ -151,24 +159,29 @@ class Bot:
 
     def more_button(self, chat):
         state = self.chats[chat]
-        return {'inline_keyboard': [[{'text': 'More', 'callback_data': 'more'}]]} if state['pos'] < len(state['docs']) else None
+        return {'inline_keyboard': [[{'text': 'Ещё', 'callback_data': 'more'}]]} if state['pos'] < len(state['docs']) else None
 
     def show_page(self, chat):
         state = self.chats[chat]
+        first = state['pos'] == 0
         chosen, state['pos'] = self.pick(state['docs'], state['pos'])
         if not chosen:
-            self.call('sendMessage', chat_id=chat, text='No more memes for this query.')
+            text = 'Ничего не нашлось, попробуй другие слова.' if first else 'По этому запросу больше ничего не нашлось.'
+            self.call('sendMessage', chat_id=chat, text=text)
             return
         self.send_album(chat, chosen)
-        note = f"mode: {state['mode']} · {state['ms']:.0f} ms · results {chosen[0][0]}–{chosen[-1][0]}"
+        note = f"режим: {state['mode']} · {state['ms']:.0f} мс · результаты {chosen[0][0]}–{chosen[-1][0]}"
         markup = self.more_button(chat)
         self.call('sendMessage', chat_id=chat, text=note, **({'reply_markup': markup} if markup else {}))
 
     def query(self, chat, text):
         state = self.chats.setdefault(chat, {'mode': 'dense'})
+        if is_cyrillic(text):
+            self.call('sendMessage', chat_id=chat, text=NOT_ENGLISH)
+            return
         mode = state['mode']
         if not self.engine.available(mode):
-            self.call('sendMessage', chat_id=chat, text='BM25 index is still loading, using dense search for now.')
+            self.call('sendMessage', chat_id=chat, text='Индекс BM25 ещё загружается, пока ищу через dense.')
             mode = 'dense'
         self.call('sendChatAction', chat_id=chat, action='upload_photo')
         docs, ms = self.engine.search(text, mode)
@@ -204,7 +217,7 @@ class Bot:
                 self.set_mode(chat, rest.strip())
             else:
                 current = self.chats.get(chat, {}).get('mode', 'dense')
-                self.call('sendMessage', chat_id=chat, text=f'Current mode: {current}. Choose:', reply_markup=self.mode_keyboard())
+                self.call('sendMessage', chat_id=chat, text=f'Сейчас режим: {current}. Выбери:', reply_markup=self.mode_keyboard())
         elif command.startswith('/'):
             self.call('sendMessage', chat_id=chat, text=HELP)
         else:
@@ -212,7 +225,7 @@ class Bot:
 
     def set_mode(self, chat, mode):
         self.chats.setdefault(chat, {})['mode'] = mode
-        self.call('sendMessage', chat_id=chat, text=f'Mode: {mode} — {MODE_INFO[mode]}')
+        self.call('sendMessage', chat_id=chat, text=f'Режим: {mode} — {MODE_INFO[mode]}')
 
     def run(self, poll_timeout=30, once=False):
         route = self.proxy or 'system settings (HTTPS_PROXY if set)'
@@ -221,8 +234,8 @@ class Bot:
         except requests.RequestException as error:
             raise SystemExit(f'cannot reach Telegram via {route}: {type(error).__name__}. '
                              'Is the VPN on? Set TG_PROXY in .env, e.g. socks5h://127.0.0.1:12334') from None
-        self.call('setMyCommands', commands=[{'command': 'start', 'description': 'how to search'},
-                                             {'command': 'mode', 'description': 'dense, bm25 or hybrid'}])
+        self.call('setMyCommands', commands=[{'command': 'start', 'description': 'как искать'},
+                                             {'command': 'mode', 'description': 'режим поиска: dense, bm25 или hybrid'}])
         self.log(f"bot @{me.get('username')} is running via {route}, Ctrl+C to stop")
         offset = None
         while True:
