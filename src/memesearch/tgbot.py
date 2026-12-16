@@ -27,18 +27,32 @@ HELP = ('Send a situation, a few words or a template name in English and I will 
         'Corpus: 575,948 memes from ImgFlip575K, 99 templates.')
 
 
-def read_token(root=Path('.')):
-    """BOT_TOKEN from the environment or from a .env file next to the project."""
-    token = os.environ.get('BOT_TOKEN')
+def read_setting(name, root=Path('.')):
+    """A setting from the environment or from a .env file next to the project; None if absent or empty."""
+    value = os.environ.get(name)
     env = Path(root) / '.env'
-    if not token and env.exists():
+    if not value and env.exists():
         for line in env.read_text().splitlines():
-            name, _, value = line.partition('=')
-            if name.strip() == 'BOT_TOKEN':
-                token = value.strip().strip('"\'')
+            key, _, raw = line.partition('=')
+            if key.strip() == name:
+                value = raw.split(' #')[0].strip().strip('"\'')
+    return value or None
+
+
+def read_token(root=Path('.')):
+    token = read_setting('BOT_TOKEN', root)
     if not token:
         raise SystemExit('BOT_TOKEN is not set: put BOT_TOKEN=... into .env or the environment')
     return token
+
+
+def proxy_settings(proxy):
+    """requests proxies for an explicit proxy URL; 'none' means a direct connection; None keeps system settings."""
+    if proxy is None:
+        return None
+    if proxy.lower() in ('none', 'direct', 'off'):
+        return {'http': None, 'https': None, 'no_proxy': '*'}
+    return {'http': proxy, 'https': proxy}
 
 
 def caption(doc, rank):
@@ -47,8 +61,10 @@ def caption(doc, rank):
 
 
 class Bot:
-    def __init__(self, engine, token, session=None, api='https://api.telegram.org', images=None, log=print):
+    def __init__(self, engine, token, session=None, api='https://api.telegram.org', images=None, log=print, proxy=None):
         self.engine = engine
+        self.proxy = proxy
+        self.proxies = proxy_settings(proxy)
         self.base = f'{api}/bot{token}'
         self.http = session or requests.Session()
         self.images = Path(images) if images else None
@@ -59,9 +75,9 @@ class Bot:
     def call(self, method, files=None, **params):
         if files:
             data = {k: json.dumps(v) if isinstance(v, (dict, list)) else v for k, v in params.items()}
-            response = self.http.post(f'{self.base}/{method}', data=data, files=files, timeout=60)
+            response = self.http.post(f'{self.base}/{method}', data=data, files=files, timeout=60, proxies=self.proxies)
         else:
-            response = self.http.post(f'{self.base}/{method}', json=params, timeout=60)
+            response = self.http.post(f'{self.base}/{method}', json=params, timeout=60, proxies=self.proxies)
         body = response.json()
         if not body.get('ok'):
             raise RuntimeError(f"{method}: {body.get('description')}")
@@ -77,7 +93,7 @@ class Bot:
     def url_alive(self, doc):
         if doc['id'] not in self.alive:
             try:
-                r = self.http.head(doc['url'], timeout=5, allow_redirects=True)
+                r = self.http.head(doc['url'], timeout=5, allow_redirects=True, proxies=self.proxies)
                 self.alive[doc['id']] = r.status_code == 200 and r.headers.get('Content-Type', 'image').startswith('image')
             except requests.RequestException:
                 self.alive[doc['id']] = False
@@ -199,10 +215,15 @@ class Bot:
         self.call('sendMessage', chat_id=chat, text=f'Mode: {mode} — {MODE_INFO[mode]}')
 
     def run(self, poll_timeout=30, once=False):
-        me = self.call('getMe')
+        route = self.proxy or 'system settings (HTTPS_PROXY if set)'
+        try:
+            me = self.call('getMe')
+        except requests.RequestException as error:
+            raise SystemExit(f'cannot reach Telegram via {route}: {type(error).__name__}. '
+                             'Is the VPN on? Set TG_PROXY in .env, e.g. socks5h://127.0.0.1:12334') from None
         self.call('setMyCommands', commands=[{'command': 'start', 'description': 'how to search'},
                                              {'command': 'mode', 'description': 'dense, bm25 or hybrid'}])
-        self.log(f"bot @{me.get('username')} is running, Ctrl+C to stop")
+        self.log(f"bot @{me.get('username')} is running via {route}, Ctrl+C to stop")
         offset = None
         while True:
             try:

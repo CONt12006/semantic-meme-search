@@ -2,7 +2,7 @@ import json
 import threading
 
 from memesearch.engine import unique
-from memesearch.tgbot import Bot, caption, read_token
+from memesearch.tgbot import Bot, caption, proxy_settings, read_setting, read_token
 
 DOCS = [{'id': f'm{i}', 'template': 'Success-Kid', 'template_name': 'Success Kid',
          'text': f'CAPTION {i}', 'url': f'https://i.imgflip.com/m{i}.jpg'} for i in range(12)]
@@ -22,14 +22,15 @@ class FakeTelegram:
     def __init__(self, dead=(), fail_album=False):
         self.calls, self.dead, self.fail_album = [], set(dead), fail_album
 
-    def post(self, url, json=None, data=None, files=None, timeout=None):
+    def post(self, url, json=None, data=None, files=None, timeout=None, proxies=None):
+        self.proxies = proxies
         method = url.rsplit('/', 1)[1]
         self.calls.append((method, json if json is not None else data, files))
         if method == 'sendMediaGroup' and self.fail_album:
             return Response({'ok': False, 'description': 'wrong file identifier'})
         return Response({'ok': True, 'result': {'username': 'demo'} if method == 'getMe' else []})
 
-    def head(self, url, timeout=None, allow_redirects=None):
+    def head(self, url, timeout=None, allow_redirects=None, proxies=None):
         return Response(status=404 if url in self.dead else 200)
 
     def sent(self, method):
@@ -114,3 +115,17 @@ def test_helpers(tmp_path, monkeypatch):
     assert len(caption({'template_name': 'T', 'text': 'x' * 2000}, 1)) == 1000
     docs = DOCS[:2] + [dict(DOCS[0], id='dup', text='caption 0'), dict(DOCS[0], id='empty', text='')]
     assert [d['id'] for d in unique(docs, range(4))] == ['m0', 'm1']
+
+
+def test_proxy_is_passed_to_every_call(tmp_path, monkeypatch):
+    tg = FakeTelegram()
+    bot = Bot(FakeEngine(), 'T', session=tg, log=lambda *a: None, proxy='socks5h://127.0.0.1:12334')
+    bot.handle(message('q'))
+    assert tg.proxies == {'http': 'socks5h://127.0.0.1:12334', 'https': 'socks5h://127.0.0.1:12334'}
+    assert proxy_settings(None) is None
+    assert proxy_settings('none')['https'] is None
+    monkeypatch.delenv('TG_PROXY', raising=False)
+    (tmp_path / '.env').write_text('BOT_TOKEN=1\nTG_PROXY=socks5h://127.0.0.1:1080  # vpn\n')
+    assert read_setting('TG_PROXY', tmp_path) == 'socks5h://127.0.0.1:1080'
+    (tmp_path / '.env').write_text('TG_PROXY=\n')
+    assert read_setting('TG_PROXY', tmp_path) is None

@@ -279,7 +279,11 @@ PYTHONPATH=src python scripts/demo.py
 
 1. создать бота у @BotFather командой `/newbot` и получить токен
 2. `cp .env.example .env` и вписать токен в `.env` - файл не попадает в git
-3. запустить
+3. если api.telegram.org напрямую недоступен - включить vpn-клиент и указать его локальный прокси в `TG_PROXY`
+   по умолчанию `socks5h://127.0.0.1:12334` - mixed-порт hiddify у других клиентов свой порт
+   пустое значение - системные настройки `HTTPS_PROXY` а `none` - прямое соединение
+   то же можно передать флагом `--proxy`
+4. запустить
 
 ```bash
 PYTHONPATH=src python scripts/tg_bot.py
@@ -297,7 +301,7 @@ PYTHONPATH=src python scripts/tg_bot.py --check
 PYTHONPATH=src python -m pytest -q
 ```
 
-29 тестов проверяют формулу bm25 метрики rrf top-k сохранение ivf возобновление кодирования слияние пересортировку bootstrap поправку холма pca int8-квантизацию и логику бота на фейковом telegram api
+30 тестов проверяют формулу bm25 метрики rrf top-k сохранение ivf возобновление кодирования слияние пересортировку bootstrap поправку холма pca int8-квантизацию и логику бота на фейковом telegram api
 
 [отчёт](reports/search_report.md) - [пять ошибок](experiments/2026-12-11_full/failures.json) - [план защиты](reports/defense.md)
 
