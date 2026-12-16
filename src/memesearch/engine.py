@@ -34,6 +34,16 @@ def unique(docs, order):
             yield doc
 
 
+def model_path(name, revision):
+    """Local snapshot of the pinned model: taken from the Hugging Face cache without any network call,
+    downloaded only if it is not cached yet."""
+    from huggingface_hub import snapshot_download
+    try:
+        return Path(snapshot_download(name, revision=revision, local_files_only=True))
+    except Exception:
+        return Path(snapshot_download(name, revision=revision))
+
+
 class Engine:
     def __init__(self, data=Path('data/full'), config=Path('configs/full.json'), key=None, device='cpu',
                  threads=4, int8=False, bm25=True):
@@ -54,7 +64,7 @@ class Engine:
             self.vectors = np.ascontiguousarray(vectors, dtype=np.float32)
             self.dense_scores = lambda q: self.vectors @ q
         torch.set_num_threads(threads)
-        self.model = SentenceTransformer(self.config['model'], revision=self.config['model_revision'], device=device)
+        self.model = SentenceTransformer(str(model_path(self.config['model'], self.config['model_revision'])), device=device)
         self.model.max_seq_length = self.config['max_seq_length']
         self.model.encode(['warm up'], normalize_embeddings=True)
         self.load_seconds = time.perf_counter() - start
